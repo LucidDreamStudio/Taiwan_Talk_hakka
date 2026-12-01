@@ -1,0 +1,288 @@
+{
+  "schema_version": 2,
+  "module_plan_version": "2026-09-23",
+  "dialect": "hailu",
+  "dialect_name": "海陸腔",
+  "level": "elementary",
+  "level_name": "初級",
+  "example_romanization_column": "海陸腔拼音_機器產生",
+  "source_rows": 1042,
+  "eligible_source_rows": 1041,
+  "complete_rows": 1017,
+  "lex_count": 840,
+  "sense_count": 840,
+  "example_count": 1017,
+  "categories": [
+    "身體心情說一說",
+    "動作表達挑戰站",
+    "怎麼形容才對？",
+    "人際互動交流所",
+    "生活大小事",
+    "城市變化任務隊",
+    "自然文化觀察室",
+    "工作、金錢與數字",
+    "校園裡怎麼說",
+    "時間地點說清楚"
+  ],
+  "category_map": {
+    "初級": [
+      "身體心情說一說",
+      "動作表達挑戰站",
+      "怎麼形容才對？",
+      "人際互動交流所",
+      "生活大小事",
+      "城市變化任務隊",
+      "自然文化觀察室",
+      "工作、金錢與數字",
+      "校園裡怎麼說",
+      "時間地點說清楚"
+    ]
+  },
+  "lesson_map": {
+    "身體心情說一說": 7,
+    "動作表達挑戰站": 8,
+    "怎麼形容才對？": 9,
+    "人際互動交流所": 10,
+    "生活大小事": 11,
+    "城市變化任務隊": 12,
+    "自然文化觀察室": 13,
+    "工作、金錢與數字": 14,
+    "校園裡怎麼說": 15,
+    "時間地點說清楚": 16
+  },
+  "modules": [
+    {
+      "medal": "銀牌",
+      "local_order": 1,
+      "lesson_order": 7,
+      "lesson_id": "lesson7",
+      "module_id": "銀牌-01",
+      "name": "身體心情說一說",
+      "category_key": "身體心情說一說",
+      "expected_sixian": 82,
+      "expected_hailu": 82,
+      "rules": [
+        {
+          "category": 1,
+          "start": null,
+          "end": null
+        },
+        {
+          "category": 2,
+          "start": null,
+          "end": null
+        },
+        {
+          "category": 15,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "medal": "銀牌",
+      "local_order": 2,
+      "lesson_order": 8,
+      "lesson_id": "lesson8",
+      "module_id": "銀牌-02",
+      "name": "動作表達挑戰站",
+      "category_key": "動作表達挑戰站",
+      "expected_sixian": 84,
+      "expected_hailu": 84,
+      "rules": [
+        {
+          "category": 3,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "medal": "銀牌",
+      "local_order": 3,
+      "lesson_order": 9,
+      "lesson_id": "lesson9",
+      "module_id": "銀牌-03",
+      "name": "怎麼形容才對？",
+      "category_key": "怎麼形容才對？",
+      "expected_sixian": 93,
+      "expected_hailu": 93,
+      "rules": [
+        {
+          "category": 5,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "medal": "銀牌",
+      "local_order": 4,
+      "lesson_order": 10,
+      "lesson_id": "lesson10",
+      "module_id": "銀牌-04",
+      "name": "人際互動交流所",
+      "category_key": "人際互動交流所",
+      "expected_sixian": 81,
+      "expected_hailu": 81,
+      "rules": [
+        {
+          "category": 6,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "medal": "銀牌",
+      "local_order": 5,
+      "lesson_order": 11,
+      "lesson_id": "lesson11",
+      "module_id": "銀牌-05",
+      "name": "生活大小事",
+      "category_key": "生活大小事",
+      "expected_sixian": 83,
+      "expected_hailu": 83,
+      "rules": [
+        {
+          "category": 7,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "medal": "銀牌",
+      "local_order": 6,
+      "lesson_order": 12,
+      "lesson_id": "lesson12",
+      "module_id": "銀牌-06",
+      "name": "城市變化任務隊",
+      "category_key": "城市變化任務隊",
+      "expected_sixian": 92,
+      "expected_hailu": 92,
+      "rules": [
+        {
+          "category": 4,
+          "start": null,
+          "end": null
+        },
+        {
+          "category": 10,
+          "start": null,
+          "end": null
+        },
+        {
+          "category": 11,
+          "start": null,
+          "end": null
+        },
+        {
+          "category": 17,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "medal": "銀牌",
+      "local_order": 7,
+      "lesson_order": 13,
+      "lesson_id": "lesson13",
+      "module_id": "銀牌-07",
+      "name": "自然文化觀察室",
+      "category_key": "自然文化觀察室",
+      "expected_sixian": 72,
+      "expected_hailu": 72,
+      "rules": [
+        {
+          "category": 8,
+          "start": null,
+          "end": null
+        },
+        {
+          "category": 9,
+          "start": null,
+          "end": null
+        },
+        {
+          "category": 14,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "medal": "銀牌",
+      "local_order": 8,
+      "lesson_order": 14,
+      "lesson_id": "lesson14",
+      "module_id": "銀牌-08",
+      "name": "工作、金錢與數字",
+      "category_key": "工作、金錢與數字",
+      "expected_sixian": 85,
+      "expected_hailu": 85,
+      "rules": [
+        {
+          "category": 12,
+          "start": null,
+          "end": null
+        },
+        {
+          "category": 16,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "medal": "銀牌",
+      "local_order": 9,
+      "lesson_order": 15,
+      "lesson_id": "lesson15",
+      "module_id": "銀牌-09",
+      "name": "校園裡怎麼說",
+      "category_key": "校園裡怎麼說",
+      "expected_sixian": 67,
+      "expected_hailu": 67,
+      "rules": [
+        {
+          "category": 13,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "medal": "銀牌",
+      "local_order": 10,
+      "lesson_order": 16,
+      "lesson_id": "lesson16",
+      "module_id": "銀牌-10",
+      "name": "時間地點說清楚",
+      "category_key": "時間地點說清楚",
+      "expected_sixian": 101,
+      "expected_hailu": 101,
+      "rules": [
+        {
+          "category": 18,
+          "start": null,
+          "end": null
+        }
+      ]
+    }
+  ],
+  "module_lex_counts": {
+    "身體心情說一說": 82,
+    "動作表達挑戰站": 84,
+    "怎麼形容才對？": 93,
+    "人際互動交流所": 81,
+    "生活大小事": 83,
+    "城市變化任務隊": 92,
+    "自然文化觀察室": 72,
+    "工作、金錢與數字": 85,
+    "校園裡怎麼說": 67,
+    "時間地點說清楚": 101
+  },
+  "module_count_warnings": []
+}

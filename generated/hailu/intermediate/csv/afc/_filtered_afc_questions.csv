@@ -1,0 +1,3 @@
+﻿source_row,lex_id,sense_id,lex_hanji,ex_hanji,ex_mandarin,invalid_fields,reason
+264,4-48,4-48-1,發出,這擺運動會總共發出600張邀請函。,這次運動會總共發出600張邀請函。,"ex_hanji,ex_mandarin",CONTAINS_LATIN_OR_DIGIT
+491,6-31,6-31-1,地動,921地動當搖。,921地震搖晃得很厲害。,"ex_hanji,ex_mandarin",CONTAINS_LATIN_OR_DIGIT

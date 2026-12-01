@@ -1,0 +1,165 @@
+[
+  {
+    "medal": "銅牌",
+    "local_order": 1,
+    "lesson_order": 1,
+    "lesson_id": "lesson1",
+    "module_id": "銅牌-01",
+    "name": "我怎麼了？",
+    "category_key": "我怎麼了？",
+    "expected_sixian": 80,
+    "expected_hailu": 80,
+    "rules": [
+      {
+        "category": 1,
+        "start": null,
+        "end": null
+      },
+      {
+        "category": 2,
+        "start": null,
+        "end": null
+      },
+      {
+        "category": 15,
+        "start": null,
+        "end": null
+      },
+      {
+        "category": 17,
+        "start": null,
+        "end": null
+      }
+    ]
+  },
+  {
+    "medal": "銅牌",
+    "local_order": 2,
+    "lesson_order": 2,
+    "lesson_id": "lesson2",
+    "module_id": "銅牌-02",
+    "name": "動一動，出發！",
+    "category_key": "動一動，出發！",
+    "expected_sixian": 76,
+    "expected_hailu": 76,
+    "rules": [
+      {
+        "category": 3,
+        "start": null,
+        "end": null
+      },
+      {
+        "category": 4,
+        "start": null,
+        "end": null
+      },
+      {
+        "category": 11,
+        "start": null,
+        "end": null
+      }
+    ]
+  },
+  {
+    "medal": "銅牌",
+    "local_order": 3,
+    "lesson_order": 3,
+    "lesson_id": "lesson3",
+    "module_id": "銅牌-03",
+    "name": "形容自然觀察室",
+    "category_key": "形容自然觀察室",
+    "expected_sixian": 84,
+    "expected_hailu": 84,
+    "rules": [
+      {
+        "category": 5,
+        "start": null,
+        "end": null
+      },
+      {
+        "category": 9,
+        "start": null,
+        "end": null
+      }
+    ]
+  },
+  {
+    "medal": "銅牌",
+    "local_order": 4,
+    "lesson_order": 4,
+    "lesson_id": "lesson4",
+    "module_id": "銅牌-04",
+    "name": "大家來作伴",
+    "category_key": "大家來作伴",
+    "expected_sixian": 72,
+    "expected_hailu": 72,
+    "rules": [
+      {
+        "category": 6,
+        "start": null,
+        "end": null
+      },
+      {
+        "category": 8,
+        "start": null,
+        "end": null
+      },
+      {
+        "category": 12,
+        "start": null,
+        "end": null
+      },
+      {
+        "category": 14,
+        "start": null,
+        "end": null
+      }
+    ]
+  },
+  {
+    "medal": "銅牌",
+    "local_order": 5,
+    "lesson_order": 5,
+    "lesson_id": "lesson5",
+    "module_id": "銅牌-05",
+    "name": "屋下大小事",
+    "category_key": "屋下大小事",
+    "expected_sixian": 96,
+    "expected_hailu": 96,
+    "rules": [
+      {
+        "category": 7,
+        "start": null,
+        "end": null
+      },
+      {
+        "category": 16,
+        "start": null,
+        "end": null
+      }
+    ]
+  },
+  {
+    "medal": "銅牌",
+    "local_order": 6,
+    "lesson_order": 6,
+    "lesson_id": "lesson6",
+    "module_id": "銅牌-06",
+    "name": "上課了，幾點？",
+    "category_key": "上課了，幾點？",
+    "expected_sixian": 75,
+    "expected_hailu": 75,
+    "rules": [
+      {
+        "category": 13,
+        "start": null,
+        "end": null
+      },
+      {
+        "category": 18,
+        "start": null,
+        "end": null
+      }
+    ]
+  }
+]

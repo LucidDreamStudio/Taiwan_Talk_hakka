@@ -1,0 +1,15 @@
+﻿scope,key,count
+TOTAL,all_problem_tokens,1254
+TOTAL,unmatched_tokens,1084
+TOTAL,ambiguous_tokens,170
+TOTAL,ambiguous_candidate_rows,374
+STATUS,AMBIGUOUS_MATCH,170
+STATUS,HAKKA_MISMATCH,139
+STATUS,HAKKA_MISMATCH_LONG,4
+STATUS,UNMATCHED,941
+CATEGORY,基礎級/大家來作伴,134
+CATEGORY,基礎級/屋下大小事,161
+CATEGORY,基礎級/形容自然觀察室,251
+CATEGORY,基礎級/我怎麼了？,230
+CATEGORY,未分類/上課了、幾點？,205
+CATEGORY,未分類/動一動、出發！,273

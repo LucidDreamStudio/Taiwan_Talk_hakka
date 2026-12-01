@@ -1,0 +1,530 @@
+{
+  "schema_version": 2,
+  "module_plan_version": "2026-09-23",
+  "dialect": "sixian",
+  "dialect_name": "四縣腔",
+  "level": "intermediate",
+  "level_name": "中級",
+  "example_romanization_column": "四縣腔拼音_機器產生",
+  "source_rows": 1915,
+  "eligible_source_rows": 1915,
+  "complete_rows": 1915,
+  "lex_count": 1701,
+  "sense_count": 1701,
+  "example_count": 1915,
+  "categories": [
+    "人體健康診察室",
+    "心裡在想什麼？",
+    "手腳動起來",
+    "進階動作任務站",
+    "居家你我他",
+    "生活裡的小眉角",
+    "怎麼形容人？",
+    "怎麼形容事？",
+    "抽象概念推理所",
+    "人際往來交流局",
+    "社會行為觀察局",
+    "時間、狀態與生命",
+    "情境說得更精準",
+    "上班賺錢去",
+    "工作上的大小事",
+    "學習有一套",
+    "藝文生活趣",
+    "自然變化觀察站",
+    "規則與數字",
+    "交通數量行動站",
+    "節慶裡的數字"
+  ],
+  "category_map": {
+    "中級": [
+      "人體健康診察室",
+      "心裡在想什麼？",
+      "手腳動起來",
+      "進階動作任務站",
+      "居家你我他",
+      "生活裡的小眉角",
+      "怎麼形容人？",
+      "怎麼形容事？",
+      "抽象概念推理所",
+      "人際往來交流局",
+      "社會行為觀察局",
+      "時間、狀態與生命",
+      "情境說得更精準",
+      "上班賺錢去",
+      "工作上的大小事",
+      "學習有一套",
+      "藝文生活趣",
+      "自然變化觀察站",
+      "規則與數字",
+      "交通數量行動站",
+      "節慶裡的數字"
+    ]
+  },
+  "lesson_map": {
+    "人體健康診察室": 17,
+    "心裡在想什麼？": 18,
+    "手腳動起來": 19,
+    "進階動作任務站": 20,
+    "居家你我他": 21,
+    "生活裡的小眉角": 22,
+    "怎麼形容人？": 23,
+    "怎麼形容事？": 24,
+    "抽象概念推理所": 25,
+    "人際往來交流局": 26,
+    "社會行為觀察局": 27,
+    "時間、狀態與生命": 28,
+    "情境說得更精準": 29,
+    "上班賺錢去": 30,
+    "工作上的大小事": 31,
+    "學習有一套": 32,
+    "藝文生活趣": 33,
+    "自然變化觀察站": 34,
+    "規則與數字": 35,
+    "交通數量行動站": 36,
+    "節慶裡的數字": 37
+  },
+  "modules": [
+    {
+      "medal": "金牌",
+      "local_order": 1,
+      "lesson_order": 17,
+      "lesson_id": "lesson17",
+      "module_id": "金牌-01",
+      "name": "人體健康診察室",
+      "category_key": "人體健康診察室",
+      "expected_sixian": 83,
+      "expected_hailu": 82,
+      "rules": [
+        {
+          "category": 1,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "medal": "金牌",
+      "local_order": 2,
+      "lesson_order": 18,
+      "lesson_id": "lesson18",
+      "module_id": "金牌-02",
+      "name": "心裡在想什麼？",
+      "category_key": "心裡在想什麼？",
+      "expected_sixian": 90,
+      "expected_hailu": 90,
+      "rules": [
+        {
+          "category": 2,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "medal": "金牌",
+      "local_order": 3,
+      "lesson_order": 19,
+      "lesson_id": "lesson19",
+      "module_id": "金牌-03",
+      "name": "手腳動起來",
+      "category_key": "手腳動起來",
+      "expected_sixian": 80,
+      "expected_hailu": 80,
+      "rules": [
+        {
+          "category": 4,
+          "start": 1,
+          "end": 80
+        }
+      ]
+    },
+    {
+      "medal": "金牌",
+      "local_order": 4,
+      "lesson_order": 20,
+      "lesson_id": "lesson20",
+      "module_id": "金牌-04",
+      "name": "進階動作任務站",
+      "category_key": "進階動作任務站",
+      "expected_sixian": 80,
+      "expected_hailu": 80,
+      "rules": [
+        {
+          "category": 4,
+          "start": 81,
+          "end": 160
+        }
+      ]
+    },
+    {
+      "medal": "金牌",
+      "local_order": 5,
+      "lesson_order": 21,
+      "lesson_id": "lesson21",
+      "module_id": "金牌-05",
+      "name": "居家你我他",
+      "category_key": "居家你我他",
+      "expected_sixian": 72,
+      "expected_hailu": 71,
+      "rules": [
+        {
+          "category": 8,
+          "start": 1,
+          "end": 64
+        },
+        {
+          "category": 3,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "medal": "金牌",
+      "local_order": 6,
+      "lesson_order": 22,
+      "lesson_id": "lesson22",
+      "module_id": "金牌-06",
+      "name": "生活裡的小眉角",
+      "category_key": "生活裡的小眉角",
+      "expected_sixian": 98,
+      "expected_hailu": 96,
+      "rules": [
+        {
+          "category": 8,
+          "start": 65,
+          "end": 128
+        },
+        {
+          "category": 13,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "medal": "金牌",
+      "local_order": 7,
+      "lesson_order": 23,
+      "lesson_id": "lesson23",
+      "module_id": "金牌-07",
+      "name": "怎麼形容人？",
+      "category_key": "怎麼形容人？",
+      "expected_sixian": 82,
+      "expected_hailu": 82,
+      "rules": [
+        {
+          "category": 9,
+          "start": 1,
+          "end": 82
+        }
+      ]
+    },
+    {
+      "medal": "金牌",
+      "local_order": 8,
+      "lesson_order": 24,
+      "lesson_id": "lesson24",
+      "module_id": "金牌-08",
+      "name": "怎麼形容事？",
+      "category_key": "怎麼形容事？",
+      "expected_sixian": 82,
+      "expected_hailu": 82,
+      "rules": [
+        {
+          "category": 9,
+          "start": 83,
+          "end": 164
+        }
+      ]
+    },
+    {
+      "medal": "金牌",
+      "local_order": 9,
+      "lesson_order": 25,
+      "lesson_id": "lesson25",
+      "module_id": "金牌-09",
+      "name": "抽象概念推理所",
+      "category_key": "抽象概念推理所",
+      "expected_sixian": 81,
+      "expected_hailu": 82,
+      "rules": [
+        {
+          "category": 9,
+          "start": 165,
+          "end": 246
+        }
+      ]
+    },
+    {
+      "medal": "金牌",
+      "local_order": 10,
+      "lesson_order": 26,
+      "lesson_id": "lesson26",
+      "module_id": "金牌-10",
+      "name": "人際往來交流局",
+      "category_key": "人際往來交流局",
+      "expected_sixian": 84,
+      "expected_hailu": 84,
+      "rules": [
+        {
+          "category": 11,
+          "start": 1,
+          "end": 84
+        }
+      ]
+    },
+    {
+      "medal": "金牌",
+      "local_order": 11,
+      "lesson_order": 27,
+      "lesson_id": "lesson27",
+      "module_id": "金牌-11",
+      "name": "社會行為觀察局",
+      "category_key": "社會行為觀察局",
+      "expected_sixian": 84,
+      "expected_hailu": 84,
+      "rules": [
+        {
+          "category": 11,
+          "start": 85,
+          "end": 168
+        }
+      ]
+    },
+    {
+      "medal": "金牌",
+      "local_order": 12,
+      "lesson_order": 28,
+      "lesson_id": "lesson28",
+      "module_id": "金牌-12",
+      "name": "時間、狀態與生命",
+      "category_key": "時間、狀態與生命",
+      "expected_sixian": 83,
+      "expected_hailu": 83,
+      "rules": [
+        {
+          "category": 12,
+          "start": 1,
+          "end": 65
+        },
+        {
+          "category": 5,
+          "start": 1,
+          "end": 18
+        }
+      ]
+    },
+    {
+      "medal": "金牌",
+      "local_order": 13,
+      "lesson_order": 29,
+      "lesson_id": "lesson29",
+      "module_id": "金牌-13",
+      "name": "情境說得更精準",
+      "category_key": "情境說得更精準",
+      "expected_sixian": 84,
+      "expected_hailu": 84,
+      "rules": [
+        {
+          "category": 12,
+          "start": 66,
+          "end": 130
+        },
+        {
+          "category": 5,
+          "start": 19,
+          "end": 37
+        }
+      ]
+    },
+    {
+      "medal": "金牌",
+      "local_order": 14,
+      "lesson_order": 30,
+      "lesson_id": "lesson30",
+      "module_id": "金牌-14",
+      "name": "上班賺錢去",
+      "category_key": "上班賺錢去",
+      "expected_sixian": 76,
+      "expected_hailu": 76,
+      "rules": [
+        {
+          "category": 17,
+          "start": 1,
+          "end": 76
+        }
+      ]
+    },
+    {
+      "medal": "金牌",
+      "local_order": 15,
+      "lesson_order": 31,
+      "lesson_id": "lesson31",
+      "module_id": "金牌-15",
+      "name": "工作上的大小事",
+      "category_key": "工作上的大小事",
+      "expected_sixian": 75,
+      "expected_hailu": 75,
+      "rules": [
+        {
+          "category": 17,
+          "start": 77,
+          "end": 151
+        }
+      ]
+    },
+    {
+      "medal": "金牌",
+      "local_order": 16,
+      "lesson_order": 32,
+      "lesson_id": "lesson32",
+      "module_id": "金牌-16",
+      "name": "學習有一套",
+      "category_key": "學習有一套",
+      "expected_sixian": 76,
+      "expected_hailu": 76,
+      "rules": [
+        {
+          "category": 18,
+          "start": 1,
+          "end": 76
+        }
+      ]
+    },
+    {
+      "medal": "金牌",
+      "local_order": 17,
+      "lesson_order": 33,
+      "lesson_id": "lesson33",
+      "module_id": "金牌-17",
+      "name": "藝文生活趣",
+      "category_key": "藝文生活趣",
+      "expected_sixian": 75,
+      "expected_hailu": 75,
+      "rules": [
+        {
+          "category": 18,
+          "start": 77,
+          "end": 151
+        }
+      ]
+    },
+    {
+      "medal": "金牌",
+      "local_order": 18,
+      "lesson_order": 34,
+      "lesson_id": "lesson34",
+      "module_id": "金牌-18",
+      "name": "自然變化觀察站",
+      "category_key": "自然變化觀察站",
+      "expected_sixian": 80,
+      "expected_hailu": 81,
+      "rules": [
+        {
+          "category": 6,
+          "start": null,
+          "end": null
+        },
+        {
+          "category": 7,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "medal": "金牌",
+      "local_order": 19,
+      "lesson_order": 35,
+      "lesson_id": "lesson35",
+      "module_id": "金牌-19",
+      "name": "規則與數字",
+      "category_key": "規則與數字",
+      "expected_sixian": 80,
+      "expected_hailu": 80,
+      "rules": [
+        {
+          "category": 10,
+          "start": null,
+          "end": null
+        },
+        {
+          "category": 16,
+          "start": 1,
+          "end": 25
+        }
+      ]
+    },
+    {
+      "medal": "金牌",
+      "local_order": 20,
+      "lesson_order": 36,
+      "lesson_id": "lesson36",
+      "module_id": "金牌-20",
+      "name": "交通數量行動站",
+      "category_key": "交通數量行動站",
+      "expected_sixian": 77,
+      "expected_hailu": 77,
+      "rules": [
+        {
+          "category": 14,
+          "start": null,
+          "end": null
+        },
+        {
+          "category": 16,
+          "start": 26,
+          "end": 50
+        }
+      ]
+    },
+    {
+      "medal": "金牌",
+      "local_order": 21,
+      "lesson_order": 37,
+      "lesson_id": "lesson37",
+      "module_id": "金牌-21",
+      "name": "節慶裡的數字",
+      "category_key": "節慶裡的數字",
+      "expected_sixian": 79,
+      "expected_hailu": 79,
+      "rules": [
+        {
+          "category": 15,
+          "start": null,
+          "end": null
+        },
+        {
+          "category": 16,
+          "start": 51,
+          "end": 72
+        }
+      ]
+    }
+  ],
+  "module_lex_counts": {
+    "人體健康診察室": 83,
+    "心裡在想什麼？": 90,
+    "手腳動起來": 80,
+    "進階動作任務站": 80,
+    "居家你我他": 72,
+    "生活裡的小眉角": 98,
+    "怎麼形容人？": 82,
+    "怎麼形容事？": 82,
+    "抽象概念推理所": 81,
+    "人際往來交流局": 84,
+    "社會行為觀察局": 84,
+    "時間、狀態與生命": 83,
+    "情境說得更精準": 84,
+    "上班賺錢去": 76,
+    "工作上的大小事": 75,
+    "學習有一套": 76,
+    "藝文生活趣": 75,
+    "自然變化觀察站": 80,
+    "規則與數字": 80,
+    "交通數量行動站": 77,
+    "節慶裡的數字": 79
+  },
+  "module_count_warnings": []
+}

@@ -1,0 +1,21 @@
+{
+  "rules": {
+    "hanji_and_hakka_must_both_match": true,
+    "hakka_case_insensitive": true,
+    "hakka_tone_sensitive": true,
+    "longest_hanji_match_first": true,
+    "ambiguous_pair_never_auto_select_first": true
+  },
+  "totals": {
+    "all_problem_tokens": 11667,
+    "unmatched_tokens": 11627,
+    "ambiguous_tokens": 40,
+    "ambiguous_candidate_rows": 80
+  },
+  "status_counts": {
+    "AMBIGUOUS_MATCH": 40,
+    "HAKKA_MISMATCH": 193,
+    "HAKKA_MISMATCH_LONG": 90,
+    "UNMATCHED": 11344
+  }
+}

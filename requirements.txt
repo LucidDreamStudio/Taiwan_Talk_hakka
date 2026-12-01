@@ -1,0 +1,6 @@
+pandas
+openpyxl
+odfpy
+tqdm
+jieba
+firebase-admin

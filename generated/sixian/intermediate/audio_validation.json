@@ -1,0 +1,14 @@
+{
+  "dialect": "sixian",
+  "level": "intermediate",
+  "expected_words": 1701,
+  "actual_words": 1701,
+  "missing_words": [],
+  "extra_words": [],
+  "expected_sentences": 1915,
+  "actual_sentences": 1916,
+  "missing_sentences": [],
+  "extra_sentences": [
+    "四縣-中級-例句-13-033(1).mp3"
+  ]
+}

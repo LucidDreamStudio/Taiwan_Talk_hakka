@@ -1,0 +1,2112 @@
+{
+  "csv_schema_count": 15,
+  "csv_schemas": [
+    {
+      "schema_id": 1,
+      "headers": [
+        "lex_ids",
+        "sense_ids",
+        "hanji",
+        "hakka",
+        "audio",
+        "big_category",
+        "small_category"
+      ],
+      "count": 98,
+      "example_files": [
+        "hailu/basic/csv/quads/基礎級/15代詞.csv",
+        "hailu/basic/csv/quads/基礎級/8生物.csv",
+        "hailu/basic/csv/quads/基礎級/6社會關係與行為.csv",
+        "hailu/basic/csv/quads/基礎級/11通訊、建設與交通.csv",
+        "hailu/basic/csv/quads/基礎級/9自然與景觀.csv"
+      ],
+      "sample_rows": [
+        {
+          "lex_ids": "[\"15-15\", \"15-9\", \"15-11\", \"15-12\"]",
+          "sense_ids": "[\"15-15-1\", \"15-9-1\", \"15-11-1\", \"15-12-1\"]",
+          "hanji": "[\"大人\", \"𠊎\", \"𠊎自家\", \"若个\"]",
+          "hakka": "[\"tai+ ngin\", \"ngai\", \"ngai cid gaˋ\", \"ngia gaiˇ\"]",
+          "audio": "[\"海陸-基礎級-詞彙-15-015.mp3\", \"海陸-基礎級-詞彙-15-009.mp3\", \"海陸-基礎級-詞彙-15-011.mp3\", \"海陸-基礎級-詞彙-15-012.mp3\"]",
+          "big_category": "基礎級",
+          "small_category": "15代詞"
+        },
+        {
+          "lex_ids": "[\"15-11\", \"15-14\", \"15-4\", \"15-7\"]",
+          "sense_ids": "[\"15-11-1\", \"15-14-1\", \"15-4-1\", \"15-7-1\"]",
+          "hanji": "[\"𠊎自家\", \"大家\", \"厥\", \"哪位\"]",
+          "hakka": "[\"ngai cid gaˋ\", \"tai+ gaˋ\", \"gia\", \"nai+ vui+\"]",
+          "audio": "[\"海陸-基礎級-詞彙-15-011.mp3\", \"海陸-基礎級-詞彙-15-014.mp3\", \"海陸-基礎級-詞彙-15-004.mp3\", \"海陸-基礎級-詞彙-15-007.mp3\"]",
+          "big_category": "基礎級",
+          "small_category": "15代詞"
+        },
+        {
+          "lex_ids": "[\"15-10\", \"15-12\", \"15-1\", \"15-7\"]",
+          "sense_ids": "[\"15-10-1\", \"15-12-1\", \"15-1-1\", \"15-7-1\"]",
+          "hanji": "[\"𠊎\", \"若个\", \"大家\", \"哪位\"]",
+          "hakka": "[\"ngai\", \"ngia gaiˇ\", \"tai+ gaˋ\", \"nai+ vui+\"]",
+          "audio": "[\"海陸-基礎級-詞彙-15-010.mp3\", \"海陸-基礎級-詞彙-15-012.mp3\", \"海陸-基礎級-詞彙-15-001.mp3\", \"海陸-基礎級-詞彙-15-007.mp3\"]",
+          "big_category": "基礎級",
+          "small_category": "15代詞"
+        }
+      ]
+    },
+    {
+      "schema_id": 2,
+      "headers": [
+        "lex_id",
+        "sense_id",
+        "lex_hanji",
+        "lex_hakka",
+        "lex_audio",
+        "ex_hanji",
+        "ex_hakka",
+        "ex_huayu",
+        "ex_audio",
+        "target_tokens",
+        "token_hanji",
+        "token_lex_ids",
+        "token_audio",
+        "big_category",
+        "small_category"
+      ],
+      "count": 106,
+      "example_files": [
+        "hailu/basic/csv/speak/基礎級/4事物狀態與變化.csv",
+        "hailu/basic/csv/speak/基礎級/16數詞量詞.csv",
+        "hailu/basic/csv/speak/基礎級/15代詞.csv",
+        "hailu/basic/csv/speak/基礎級/8生物.csv",
+        "hailu/basic/csv/speak/基礎級/6社會關係與行為.csv"
+      ],
+      "sample_rows": [
+        {
+          "lex_id": "4-1",
+          "sense_id": "4-1-1",
+          "lex_hanji": "出",
+          "lex_hakka": "chud",
+          "lex_audio": "海陸-基礎級-詞彙-04-001.mp3",
+          "ex_hanji": "熱到緊出汗。",
+          "ex_hakka": "ngiedˋ doˇ ginˊ chud hon+.",
+          "ex_huayu": "熱得一直出汗。",
+          "ex_audio": "海陸-基礎級-例句-04-001.mp3",
+          "target_tokens": "[\"ngiedˋ\", \"doˇ\", \"ginˊ\", \"chud\", \"hon+.\"]",
+          "token_hanji": "[\"熱\", \"到\", \"緊\", \"出\", \"汗\"]",
+          "token_lex_ids": "[\"5-45\", \"16-6\", \"\", \"4-1\", \"\"]",
+          "token_audio": "[\"海陸-基礎級-詞彙-05-045.mp3\", \"海陸-基礎級-詞彙-16-006.mp3\", \"\", \"海陸-基礎級-詞彙-04-001.mp3\", \"\"]",
+          "big_category": "基礎級",
+          "small_category": "4事物狀態與變化"
+        },
+        {
+          "lex_id": "4-2",
+          "sense_id": "4-2-1",
+          "lex_hanji": "可能",
+          "lex_hakka": "koˊ nen",
+          "lex_audio": "海陸-基礎級-詞彙-04-002.mp3",
+          "ex_hanji": "無風無水，無可能放尞啦！",
+          "ex_hakka": "mo fungˋ mo shuiˊ, mo koˊ nen biongˇ liau+ laˋ!",
+          "ex_huayu": "無風無雨，不可能放假啦！",
+          "ex_audio": "海陸-基礎級-例句-04-002.mp3",
+          "target_tokens": "[\"mo\", \"fungˋ\", \"mo\", \"shuiˊ,\", \"mo\", \"koˊ\", \"nen\", \"biongˇ\", \"liau+\", \"laˋ!\"]",
+          "token_hanji": "[\"無\", \"風\", \"無\", \"水\", \"無\", \"可\", \"能\", \"放\", \"尞\", \"啦\"]",
+          "token_lex_ids": "[\"17-14\", \"9-4\", \"17-14\", \"9-7\", \"17-14\", \"\", \"\", \"3-3\", \"13-17\", \"\"]",
+          "token_audio": "[\"海陸-基礎級-詞彙-17-014.mp3\", \"海陸-基礎級-詞彙-09-004.mp3\", \"海陸-基礎級-詞彙-17-014.mp3\", \"海陸-基礎級-詞彙-09-007.mp3\", \"海陸-基礎級-詞彙-17-014.mp3\", \"\", \"\", \"海陸-基礎級-詞彙-03-003.mp3\", \"海陸-基礎級-詞彙-13-017.mp3\", \"\"]",
+          "big_category": "基礎級",
+          "small_category": "4事物狀態與變化"
+        },
+        {
+          "lex_id": "4-3",
+          "sense_id": "4-3-1",
+          "lex_hanji": "開始",
+          "lex_hakka": "koiˋ shiˊ",
+          "lex_audio": "海陸-基礎級-詞彙-04-003.mp3",
+          "ex_hanji": "比賽開始！遽遽走！",
+          "ex_hakka": "biˊ soiˇ koiˋ shiˊ! giag giag zeuˊ!",
+          "ex_huayu": "比賽開始！快點跑！",
+          "ex_audio": "海陸-基礎級-例句-04-003.mp3",
+          "target_tokens": "[\"biˊ\", \"soiˇ\", \"koiˋ\", \"shiˊ!\", \"giag\", \"giag\", \"zeuˊ!\"]",
+          "token_hanji": "[\"比\", \"賽\", \"開\", \"始\", \"遽\", \"遽\", \"走\"]",
+          "token_lex_ids": "[\"\", \"16-31\", \"3-27\", \"\", \"\", \"\", \"3-49\"]",
+          "token_audio": "[\"\", \"海陸-基礎級-詞彙-16-031.mp3\", \"海陸-基礎級-詞彙-03-027.mp3\", \"\", \"\", \"\", \"海陸-基礎級-詞彙-03-049.mp3\"]",
+          "big_category": "基礎級",
+          "small_category": "4事物狀態與變化"
+        }
+      ]
+    },
+    {
+      "schema_id": 3,
+      "headers": [
+        "schema_version",
+        "question_type",
+        "status",
+        "lex_id",
+        "sense_id",
+        "hanji",
+        "hakka",
+        "hakka_len",
+        "lex_audio",
+        "hakka_options",
+        "hakka_options_hanji",
+        "hakka_options_audio",
+        "hakka_option_lex_ids",
+        "hakka_option_categories",
+        "hakka_length_diffs",
+        "hakka_correct_index",
+        "meaning",
+        "meaning_options",
+        "meaning_option_lex_ids",
+        "meaning_option_sense_ids",
+        "meaning_option_categories",
+        "meaning_length_diffs",
+        "meaning_correct_index",
+        "big_category",
+        "small_category"
+      ],
+      "count": 106,
+      "example_files": [
+        "hailu/basic/csv/listen/基礎級/4事物狀態與變化.csv",
+        "hailu/basic/csv/listen/基礎級/16數詞量詞.csv",
+        "hailu/basic/csv/listen/基礎級/15代詞.csv",
+        "hailu/basic/csv/listen/基礎級/8生物.csv",
+        "hailu/basic/csv/listen/基礎級/6社會關係與行為.csv"
+      ],
+      "sample_rows": [
+        {
+          "schema_version": "2",
+          "question_type": "listen_choice",
+          "status": "active",
+          "lex_id": "4-1",
+          "sense_id": "4-1-1",
+          "hanji": "出",
+          "hakka": "chud",
+          "hakka_len": "4",
+          "lex_audio": "海陸-基礎級-詞彙-04-001.mp3",
+          "hakka_options": "[\"chud\", \"gamˊ\"]",
+          "hakka_options_hanji": "[\"出\", \"減\"]",
+          "hakka_options_audio": "[\"海陸-基礎級-詞彙-04-001.mp3\", \"海陸-基礎級-詞彙-12-003.mp3\"]",
+          "hakka_option_lex_ids": "[\"4-1\", \"12-3\"]",
+          "hakka_option_categories": "[[\"4事物狀態與變化\"], [\"12職業與經濟\"]]",
+          "hakka_length_diffs": "[0, 0]",
+          "hakka_correct_index": "0",
+          "meaning": "出",
+          "meaning_options": "[\"出\", \"減\", \"寫\"]",
+          "meaning_option_lex_ids": "[\"4-1\", \"12-3\", \"3-47\"]",
+          "meaning_option_sense_ids": "[\"4-1-1\", \"12-3-1\", \"3-47-1\"]",
+          "meaning_option_categories": "[[\"4事物狀態與變化\"], [\"12職業與經濟\"], [\"3外在活動與動作\"]]",
+          "meaning_length_diffs": "[0, 0, 0]",
+          "meaning_correct_index": "0",
+          "big_category": "基礎級",
+          "small_category": "4事物狀態與變化"
+        },
+        {
+          "schema_version": "2",
+          "question_type": "listen_choice",
+          "status": "active",
+          "lex_id": "4-2",
+          "sense_id": "4-2-1",
+          "hanji": "可能",
+          "hakka": "koˊ nen",
+          "hakka_len": "6",
+          "lex_audio": "海陸-基礎級-詞彙-04-002.mp3",
+          "hakka_options": "[\"koˊ nen\", \"siongˊ\"]",
+          "hakka_options_hanji": "[\"可能\", \"想\"]",
+          "hakka_options_audio": "[\"海陸-基礎級-詞彙-04-002.mp3\", \"海陸-基礎級-詞彙-02-016.mp3\"]",
+          "hakka_option_lex_ids": "[\"4-2\", \"2-16\"]",
+          "hakka_option_categories": "[[\"4事物狀態與變化\"], [\"2心理活動與感覺\"]]",
+          "hakka_length_diffs": "[0, 0]",
+          "hakka_correct_index": "0",
+          "meaning": "可能",
+          "meaning_options": "[\"可能\", \"手機\", \"小姐\"]",
+          "meaning_option_lex_ids": "[\"4-2\", \"11-11\", \"6-23\"]",
+          "meaning_option_sense_ids": "[\"4-2-1\", \"11-11-1\", \"6-23-1\"]",
+          "meaning_option_categories": "[[\"4事物狀態與變化\"], [\"11通訊、建設與交通\"], [\"6社會關係與行為\"]]",
+          "meaning_length_diffs": "[0, 0, 0]",
+          "meaning_correct_index": "0",
+          "big_category": "基礎級",
+          "small_category": "4事物狀態與變化"
+        },
+        {
+          "schema_version": "2",
+          "question_type": "listen_choice",
+          "status": "active",
+          "lex_id": "4-3",
+          "sense_id": "4-3-1",
+          "hanji": "開始",
+          "hakka": "koiˋ shiˊ",
+          "hakka_len": "8",
+          "lex_audio": "海陸-基礎級-詞彙-04-003.mp3",
+          "hakka_options": "[\"koiˋ shiˊ\", \"gungˋ koˇ\"]",
+          "hakka_options_hanji": "[\"開始\", \"功課\"]",
+          "hakka_options_audio": "[\"海陸-基礎級-詞彙-04-003.mp3\", \"海陸-基礎級-詞彙-13-010.mp3\"]",
+          "hakka_option_lex_ids": "[\"4-3\", \"13-10\"]",
+          "hakka_option_categories": "[[\"4事物狀態與變化\"], [\"13藝文與教育\"]]",
+          "hakka_length_diffs": "[0, 0]",
+          "hakka_correct_index": "0",
+          "meaning": "開始",
+          "meaning_options": "[\"開始\", \"0、零\", \"姊夫\"]",
+          "meaning_option_lex_ids": "[\"4-3\", \"16-17\", \"6-6\"]",
+          "meaning_option_sense_ids": "[\"4-3-1\", \"16-17-1\", \"6-6-1\"]",
+          "meaning_option_categories": "[[\"4事物狀態與變化\"], [\"16數詞量詞\"], [\"6社會關係與行為\"]]",
+          "meaning_length_diffs": "[0, 0, 0]",
+          "meaning_correct_index": "0",
+          "big_category": "基礎級",
+          "small_category": "4事物狀態與變化"
+        }
+      ]
+    },
+    {
+      "schema_id": 4,
+      "headers": [
+        "source_example_id",
+        "lex_id",
+        "sense_id",
+        "ex_hanji",
+        "ex_hakka",
+        "ex_mandarin",
+        "big_category",
+        "small_category",
+        "reason"
+      ],
+      "count": 6,
+      "example_files": [
+        "hailu/basic/csv/mcq/_build_errors.csv",
+        "hailu/intermediate/csv/mcq/_build_errors.csv",
+        "hailu/elementary/csv/mcq/_build_errors.csv",
+        "sixian/basic/csv/mcq/_build_errors.csv",
+        "sixian/intermediate/csv/mcq/_build_errors.csv"
+      ],
+      "sample_rows": []
+    },
+    {
+      "schema_id": 5,
+      "headers": [
+        "schema_version",
+        "import_key",
+        "question_type",
+        "source_example_id",
+        "lex_id",
+        "sense_id",
+        "ex_hanji",
+        "ex_hakka",
+        "ex_mandarin",
+        "ex_audio",
+        "big_category",
+        "small_category",
+        "correct_index",
+        "options_hanji",
+        "options_hakka",
+        "options_mandarin",
+        "options_audio",
+        "status"
+      ],
+      "count": 112,
+      "example_files": [
+        "hailu/basic/csv/mcq/_all_mcq_questions.csv",
+        "hailu/basic/csv/mcq/基礎級/4事物狀態與變化.csv",
+        "hailu/basic/csv/mcq/基礎級/16數詞量詞.csv",
+        "hailu/basic/csv/mcq/基礎級/15代詞.csv",
+        "hailu/basic/csv/mcq/基礎級/8生物.csv"
+      ],
+      "sample_rows": [
+        {
+          "schema_version": "1",
+          "import_key": "mcq_example_55c08f21a1a8723a36ae9925",
+          "question_type": "mcq_example",
+          "source_example_id": "11-10",
+          "lex_id": "11-10",
+          "sense_id": "11-10-1",
+          "ex_hanji": "高雄港有當多船仔。",
+          "ex_hakka": "goˋ hiung gongˊ rhiuˋ dongˋ doˋ shon er.",
+          "ex_mandarin": "高雄港有很多船。",
+          "ex_audio": "海陸-基礎級-例句-11-010.mp3",
+          "big_category": "基礎級",
+          "small_category": "11通訊、建設與交通",
+          "correct_index": "6",
+          "options_hanji": "[\"做毋得在教室肚擲球仔。\", \"拿碗公來張湯。\", \"在外地做事，愛好好照顧自家！\", \"該片、該兜、該位。\", \"企在佢正手片。\", \"佢食墨斗魚，食到嘴烏烏。\", \"高雄港有當多船仔。\", \"天時會轉冷咧！愛著多兜仔！\"]",
+          "options_hakka": "[\"zoˇ m ded diˇ gauˇ shid duˊ debˋ kiu er.\", \"naˋ vonˊ gungˋ loi zhongˋ tongˋ.\", \"diˇ ngoi+ ti+ zoˇ she+, oiˇ hoˊ hoˊ zhauˇ guˇ cid gaˋ!\", \"gai pienˊ 、 gai deuˋ 、 gai vui+.\", \"kiˋ cai+ gi zhinˇ shiuˊ pienˊ.\", \"gi shidˋ medˋ deuˊ ng, shidˋ doˇ zhoiˇ vuˋ vuˋ.\", \"goˋ hiung gongˊ rhiuˋ dongˋ doˋ shon er.\", \"tienˋ shi voi+ zhonˊ langˋ leˋ! oiˇ chogˋ doˋ deuˋ er!\"]",
+          "options_mandarin": "[\"不可以在教室裡丟球。\", \"拿碗公來裝湯。\", \"在外面工作，要好好照顧自己！\", \"那邊、那些、那裡。\", \"站在他的右邊。\", \"他吃烏賊，吃得嘴巴黑黑的。\", \"高雄港有很多船。\", \"天氣將要變冷了！要穿多一點！\"]",
+          "options_audio": "[\"海陸-基礎級-例句-13-015.mp3\", \"海陸-基礎級-例句-07-045.mp3\", \"海陸-基礎級-例句-15-013.mp3\", \"海陸-基礎級-例句-15-002-02.mp3\", \"海陸-基礎級-例句-18-026.mp3\", \"海陸-基礎級-例句-01-017-02.mp3\", \"海陸-基礎級-例句-11-010.mp3\", \"海陸-基礎級-例句-17-018.mp3\"]",
+          "status": "active"
+        },
+        {
+          "schema_version": "1",
+          "import_key": "mcq_example_a5737665dbea5b22de8e0966",
+          "question_type": "mcq_example",
+          "source_example_id": "11-11",
+          "lex_id": "11-11",
+          "sense_id": "11-11-1",
+          "ex_hanji": "緊搞手機，目珠會壞忒！",
+          "ex_hakka": "ginˊ gauˊ shiuˊ giˋ, mug zhuˋ voi+ fai+ ted!",
+          "ex_mandarin": "一直玩手機，眼睛會壞掉！",
+          "ex_audio": "海陸-基礎級-例句-11-011.mp3",
+          "big_category": "基礎級",
+          "small_category": "11通訊、建設與交通",
+          "correct_index": "0",
+          "options_hanji": "[\"緊搞手機，目珠會壞忒！\", \"食飽夜來去散步好無？\", \"隔壁火燒屋，還得人驚。\", \"嬰兒仔正生牙齒。\", \"天頂無麼个雲。\", \"這花鼻起來香香。\", \"有閒正來尞！\", \"佢一張嘴講無停，當吵。\"]",
+          "options_hakka": "[\"ginˊ gauˊ shiuˊ giˋ, mug zhuˋ voi+ fai+ ted!\", \"shidˋ bauˊ rha+ loi hiˇ sanˇ pu+ hoˊ mo?\", \"gag biag foˊ shauˋ vug, han ded ngin giangˋ.\", \"oˋ nga er zhangˇ sangˋ nga chiˊ.\", \"tienˋ dangˊ mo maˊ gaiˇ rhun.\", \"liaˊ faˋ pi+ hiˊ loi hiongˋ hiongˋ.\", \"rhiuˋ han zhangˇ loi liau+!\", \"gi rhid zhongˋ zhoiˇ gongˊ mo tin, dongˋ cau.\"]",
+          "options_mandarin": "[\"一直玩手機，眼睛會壞掉！\", \"吃完晚餐後去散步好嗎？\", \"隔壁火燒房子，很可怕。\", \"嬰兒剛長牙齒。\", \"天空沒什麼雲。\", \"這花聞起來香香的。\", \"有空再來坐坐！\", \"他一張嘴講不停，很吵。\"]",
+          "options_audio": "[\"海陸-基礎級-例句-11-011.mp3\", \"海陸-基礎級-例句-02-001.mp3\", \"海陸-基礎級-例句-09-003.mp3\", \"海陸-基礎級-例句-01-018-02.mp3\", \"海陸-基礎級-例句-09-008.mp3\", \"海陸-基礎級-例句-03-036.mp3\", \"海陸-基礎級-例句-06-037.mp3\", \"海陸-基礎級-例句-04-005-01.mp3\"]",
+          "status": "active"
+        },
+        {
+          "schema_version": "1",
+          "import_key": "mcq_example_87d6cb707ee17a2f77c2a109",
+          "question_type": "mcq_example",
+          "source_example_id": "11-12",
+          "lex_id": "11-12",
+          "sense_id": "11-12-1",
+          "ex_hanji": "有事情就打電話分阿銘。",
+          "ex_hakka": "rhiuˋ sii+ cin ciu+ daˊ tien+ faˇ bunˋ a+ menˊ.",
+          "ex_mandarin": "有事情就打電話給阿銘。",
+          "ex_audio": "海陸-基礎級-例句-11-012.mp3",
+          "big_category": "基礎級",
+          "small_category": "11通訊、建設與交通",
+          "correct_index": "6",
+          "options_hanji": "[\"當在該食飯，電話就響咧！\", \"人客來咧，遽去泡茶。\", \"爌肉个味緒當香。\", \"你个衫著毋著片咧！\", \"大樹下、桌下、伯公下。\", \"好尞一下咧，目珠會看壞忒。\", \"有事情就打電話分阿銘。\", \"這字寫毋著咧！\"]",
+          "options_hakka": "[\"dongˋ diˇ gai shidˋ pon+, tien+ faˇ ciu+ hiongˊ leˋ!\", \"ngin hag loi leˋ, giag hiˇ pauˇ ca.\", \"kongˇ ngiug gaiˇ mui+ siˇ dongˋ hiongˋ.\", \"ngi gaiˇ samˋ zhog m chogˋ pienˊ leˋ!\", \"tai+ shu+ haˋ 、 zog haˋ 、 bag gungˋ haˋ.\", \"hoˊ liau+ rhid ha+ leˋ, mug zhuˋ voi+ konˇ fai+ ted.\", \"rhiuˋ sii+ cin ciu+ daˊ tien+ faˇ bunˋ a+ menˊ.\", \"liaˊ sii+ siaˊ m chogˋ leˋ!\"]",
+          "options_mandarin": "[\"正在吃飯，電話就響了！\", \"客人來了，快去泡茶。\", \"爌肉的味道很香。\", \"你的衣服穿反了！\", \"大樹下、桌下、土地公廟周邊。\", \"該休息一下了，眼睛會看壞。\", \"有事情就打電話給阿銘。\", \"這字寫錯了！\"]",
+          "options_audio": "[\"海陸-基礎級-例句-18-011.mp3\", \"海陸-基礎級-例句-07-007.mp3\", \"海陸-基礎級-例句-05-026.mp3\", \"海陸-基礎級-例句-03-052.mp3\", \"海陸-基礎級-例句-18-018.mp3\", \"海陸-基礎級-例句-13-017-03.mp3\", \"海陸-基礎級-例句-11-012.mp3\", \"海陸-基礎級-例句-05-006-02.mp3\"]",
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "schema_id": 6,
+      "headers": [
+        "qid",
+        "lex_id",
+        "sense_id",
+        "lex_hanji",
+        "lex_hakka",
+        "lex_audio",
+        "ex_hanji",
+        "ex_hakka",
+        "ex_huayu",
+        "ex_audio",
+        "target_tokens",
+        "token_hanji",
+        "token_lex_ids",
+        "token_audio",
+        "sentence_hakka_variants",
+        "sentence_hanji_variants",
+        "prompt_hanji_mask",
+        "prompt_hakka_mask",
+        "answer_hanji",
+        "answer_hakka",
+        "answer_hakka_key",
+        "accepted_hanji",
+        "accepted_hakka",
+        "accepted_hakka_keys",
+        "big_category",
+        "small_category"
+      ],
+      "count": 106,
+      "example_files": [
+        "hailu/basic/csv/typein/基礎級/4事物狀態與變化.csv",
+        "hailu/basic/csv/typein/基礎級/16數詞量詞.csv",
+        "hailu/basic/csv/typein/基礎級/15代詞.csv",
+        "hailu/basic/csv/typein/基礎級/8生物.csv",
+        "hailu/basic/csv/typein/基礎級/6社會關係與行為.csv"
+      ],
+      "sample_rows": [
+        {
+          "qid": "4-1-0-U",
+          "lex_id": "4-1",
+          "sense_id": "4-1-1",
+          "lex_hanji": "出",
+          "lex_hakka": "chud",
+          "lex_audio": "海陸-基礎級-詞彙-04-001.mp3",
+          "ex_hanji": "熱到緊出汗。",
+          "ex_hakka": "ngiedˋ doˇ ginˊ chud hon+.",
+          "ex_huayu": "熱得一直出汗。",
+          "ex_audio": "海陸-基礎級-例句-04-001.mp3",
+          "target_tokens": "[\"ngiedˋ\", \"doˇ\", \"ginˊ\", \"chud\", \"hon+.\"]",
+          "token_hanji": "[\"熱\", \"到\", \"緊\", \"出\", \"汗\"]",
+          "token_lex_ids": "[\"5-45\", \"16-6\", \"\", \"4-1\", \"\"]",
+          "token_audio": "[\"海陸-基礎級-詞彙-05-045.mp3\", \"海陸-基礎級-詞彙-16-006.mp3\", \"\", \"海陸-基礎級-詞彙-04-001.mp3\", \"\"]",
+          "sentence_hakka_variants": "[[\"ngiedˋ\"], [\"doˇ\", \"doˋ\"], [\"ginˊ\"], [\"chud\"], [\"hon+.\"]]",
+          "sentence_hanji_variants": "[[\"熱\"], [\"到\"], [\"緊\"], [\"出\"], [\"汗\"]]",
+          "prompt_hanji_mask": "熱到緊［＿＿］汗。",
+          "prompt_hakka_mask": "ngiedˋ doˇ ginˊ ［______］ hon+.",
+          "answer_hanji": "出",
+          "answer_hakka": "chud",
+          "answer_hakka_key": "chud",
+          "accepted_hanji": "[\"出\"]",
+          "accepted_hakka": "[\"chud\"]",
+          "accepted_hakka_keys": "[\"chud\"]",
+          "big_category": "基礎級",
+          "small_category": "4事物狀態與變化"
+        },
+        {
+          "qid": "4-2-1-U",
+          "lex_id": "4-2",
+          "sense_id": "4-2-1",
+          "lex_hanji": "可能",
+          "lex_hakka": "koˊ nen",
+          "lex_audio": "海陸-基礎級-詞彙-04-002.mp3",
+          "ex_hanji": "無風無水，無可能放尞啦！",
+          "ex_hakka": "mo fungˋ mo shuiˊ, mo koˊ nen biongˇ liau+ laˋ!",
+          "ex_huayu": "無風無雨，不可能放假啦！",
+          "ex_audio": "海陸-基礎級-例句-04-002.mp3",
+          "target_tokens": "[\"mo\", \"fungˋ\", \"mo\", \"shuiˊ,\", \"mo\", \"koˊ nen\", \"biongˇ\", \"liau+\", \"laˋ!\"]",
+          "token_hanji": "[\"無\", \"風\", \"無\", \"水\", \"無\", \"可能\", \"放\", \"尞\", \"啦\"]",
+          "token_lex_ids": "[\"17-14\", \"9-4\", \"17-14\", \"9-7\", \"17-14\", \"4-2\", \"3-3\", \"13-17\", \"\"]",
+          "token_audio": "[\"海陸-基礎級-詞彙-17-014.mp3\", \"海陸-基礎級-詞彙-09-004.mp3\", \"海陸-基礎級-詞彙-17-014.mp3\", \"海陸-基礎級-詞彙-09-007.mp3\", \"海陸-基礎級-詞彙-17-014.mp3\", \"海陸-基礎級-詞彙-04-002.mp3\", \"海陸-基礎級-詞彙-03-003.mp3\", \"海陸-基礎級-詞彙-13-017.mp3\", \"\"]",
+          "sentence_hakka_variants": "[[\"mo\"], [\"fung\", \"fungˋ\"], [\"mo\"], [\"shuiˊ\"], [\"mo\"], [\"koˊ nen\"], [\"biongˇ\"], [\"liau+\"], [\"laˋ!\"]]",
+          "sentence_hanji_variants": "[[\"無\"], [\"風\"], [\"無\"], [\"水\"], [\"無\"], [\"可能\"], [\"放\"], [\"尞\"], [\"啦\"]]",
+          "prompt_hanji_mask": "無風無水，無［＿＿］放尞啦！",
+          "prompt_hakka_mask": "",
+          "answer_hanji": "可能",
+          "answer_hakka": "koˊ nen",
+          "answer_hakka_key": "ko nen",
+          "accepted_hanji": "[\"可能\"]",
+          "accepted_hakka": "[\"koˊ nen\"]",
+          "accepted_hakka_keys": "[\"ko nen\"]",
+          "big_category": "基礎級",
+          "small_category": "4事物狀態與變化"
+        },
+        {
+          "qid": "4-3-2-U",
+          "lex_id": "4-3",
+          "sense_id": "4-3-1",
+          "lex_hanji": "開始",
+          "lex_hakka": "koiˋ shiˊ",
+          "lex_audio": "海陸-基礎級-詞彙-04-003.mp3",
+          "ex_hanji": "比賽開始！遽遽走！",
+          "ex_hakka": "biˊ soiˇ koiˋ shiˊ! giag giag zeuˊ!",
+          "ex_huayu": "比賽開始！快點跑！",
+          "ex_audio": "海陸-基礎級-例句-04-003.mp3",
+          "target_tokens": "[\"biˊ soiˇ\", \"koiˋ shiˊ!\", \"giag\", \"giag\", \"zeuˊ!\"]",
+          "token_hanji": "[\"比賽\", \"開始\", \"遽\", \"遽\", \"走\"]",
+          "token_lex_ids": "[\"13-1\", \"4-3\", \"\", \"\", \"3-49\"]",
+          "token_audio": "[\"海陸-基礎級-詞彙-13-001.mp3\", \"海陸-基礎級-詞彙-04-003.mp3\", \"\", \"\", \"海陸-基礎級-詞彙-03-049.mp3\"]",
+          "sentence_hakka_variants": "[[\"biˊ soiˇ\"], [\"koiˋ shiˊ\"], [\"giag\"], [\"giag\"], [\"zeuˊ\"]]",
+          "sentence_hanji_variants": "[[\"比賽\"], [\"開始\"], [\"遽\"], [\"遽\"], [\"走\"]]",
+          "prompt_hanji_mask": "比賽［＿＿］！遽遽走！",
+          "prompt_hakka_mask": "",
+          "answer_hanji": "開始",
+          "answer_hakka": "koiˋ shiˊ",
+          "answer_hakka_key": "koi shi",
+          "accepted_hanji": "[\"開始\"]",
+          "accepted_hakka": "[\"koiˋ shiˊ\"]",
+          "accepted_hakka_keys": "[\"koi shi\"]",
+          "big_category": "基礎級",
+          "small_category": "4事物狀態與變化"
+        }
+      ]
+    },
+    {
+      "schema_id": 7,
+      "headers": [
+        "source_row",
+        "lex_id",
+        "sense_id",
+        "lex_hanji",
+        "ex_hanji",
+        "ex_mandarin",
+        "invalid_fields",
+        "reason"
+      ],
+      "count": 6,
+      "example_files": [
+        "hailu/basic/csv/afc/_filtered_afc_questions.csv",
+        "hailu/intermediate/csv/afc/_filtered_afc_questions.csv",
+        "hailu/elementary/csv/afc/_filtered_afc_questions.csv",
+        "sixian/basic/csv/afc/_filtered_afc_questions.csv",
+        "sixian/intermediate/csv/afc/_filtered_afc_questions.csv"
+      ],
+      "sample_rows": [
+        {
+          "source_row": "264",
+          "lex_id": "4-48",
+          "sense_id": "4-48-1",
+          "lex_hanji": "發出",
+          "ex_hanji": "這擺運動會總共發出600張邀請函。",
+          "ex_mandarin": "這次運動會總共發出600張邀請函。",
+          "invalid_fields": "ex_hanji,ex_mandarin",
+          "reason": "CONTAINS_LATIN_OR_DIGIT"
+        },
+        {
+          "source_row": "491",
+          "lex_id": "6-31",
+          "sense_id": "6-31-1",
+          "lex_hanji": "地動",
+          "ex_hanji": "921地動當搖。",
+          "ex_mandarin": "921地震搖晃得很厲害。",
+          "invalid_fields": "ex_hanji,ex_mandarin",
+          "reason": "CONTAINS_LATIN_OR_DIGIT"
+        }
+      ]
+    },
+    {
+      "schema_id": 8,
+      "headers": [
+        "lex_id",
+        "sense_id",
+        "lex_hanji",
+        "lex_hakka",
+        "lex_audio",
+        "ex_hanji",
+        "ex_hakka",
+        "ex_mandarin",
+        "ex_audio",
+        "target_tokens",
+        "token_hanji",
+        "token_lex_ids",
+        "token_audio",
+        "cloze_hanji",
+        "cloze_hakka",
+        "answer_hanji",
+        "answer_hakka",
+        "options_hanji",
+        "options_hakka",
+        "big_category",
+        "small_category"
+      ],
+      "count": 106,
+      "example_files": [
+        "hailu/basic/csv/afc/基礎級/4事物狀態與變化.csv",
+        "hailu/basic/csv/afc/基礎級/16數詞量詞.csv",
+        "hailu/basic/csv/afc/基礎級/15代詞.csv",
+        "hailu/basic/csv/afc/基礎級/8生物.csv",
+        "hailu/basic/csv/afc/基礎級/6社會關係與行為.csv"
+      ],
+      "sample_rows": [
+        {
+          "lex_id": "4-1",
+          "sense_id": "4-1-1",
+          "lex_hanji": "出",
+          "lex_hakka": "chud",
+          "lex_audio": "海陸-基礎級-詞彙-04-001.mp3",
+          "ex_hanji": "熱到緊出汗。",
+          "ex_hakka": "ngiedˋ doˇ ginˊ chud hon+.",
+          "ex_mandarin": "熱得一直出汗。",
+          "ex_audio": "海陸-基礎級-例句-04-001.mp3",
+          "target_tokens": "[\"ngiedˋ\", \"doˇ\", \"ginˊ\", \"chud\", \"hon+.\"]",
+          "token_hanji": "[\"熱\", \"到\", \"緊\", \"出\", \"汗\"]",
+          "token_lex_ids": "[\"5-45\", \"16-6\", \"\", \"4-1\", \"\"]",
+          "token_audio": "[\"海陸-基礎級-詞彙-05-045.mp3\", \"海陸-基礎級-詞彙-16-006.mp3\", \"\", \"海陸-基礎級-詞彙-04-001.mp3\", \"\"]",
+          "cloze_hanji": "熱到緊____汗。",
+          "cloze_hakka": "ngiedˋ doˇ ginˊ ____ hon+.",
+          "answer_hanji": "出",
+          "answer_hakka": "chud",
+          "options_hanji": "[\"出\", \"票\", \"字\", \"高\"]",
+          "options_hakka": "[\"chud\", \"chu+\", \"ciu+\", \"cai+\"]",
+          "big_category": "基礎級",
+          "small_category": "4事物狀態與變化"
+        },
+        {
+          "lex_id": "4-2",
+          "sense_id": "4-2-1",
+          "lex_hanji": "可能",
+          "lex_hakka": "koˊ nen",
+          "lex_audio": "海陸-基礎級-詞彙-04-002.mp3",
+          "ex_hanji": "無風無水，無可能放尞啦！",
+          "ex_hakka": "mo fungˋ mo shuiˊ, mo koˊ nen biongˇ liau+ laˋ!",
+          "ex_mandarin": "無風無雨，不可能放假啦！",
+          "ex_audio": "海陸-基礎級-例句-04-002.mp3",
+          "target_tokens": "[\"mo\", \"fungˋ\", \"mo\", \"shuiˊ,\", \"mo\", \"koˊ\", \"nen\", \"biongˇ\", \"liau+\", \"laˋ!\"]",
+          "token_hanji": "[\"無\", \"風\", \"無\", \"水\", \"無\", \"可\", \"能\", \"放\", \"尞\", \"啦\"]",
+          "token_lex_ids": "[\"17-14\", \"9-4\", \"17-14\", \"9-7\", \"17-14\", \"\", \"\", \"3-3\", \"13-17\", \"\"]",
+          "token_audio": "[\"海陸-基礎級-詞彙-17-014.mp3\", \"海陸-基礎級-詞彙-09-004.mp3\", \"海陸-基礎級-詞彙-17-014.mp3\", \"海陸-基礎級-詞彙-09-007.mp3\", \"海陸-基礎級-詞彙-17-014.mp3\", \"\", \"\", \"海陸-基礎級-詞彙-03-003.mp3\", \"海陸-基礎級-詞彙-13-017.mp3\", \"\"]",
+          "cloze_hanji": "無風無水，無____放尞啦！",
+          "cloze_hakka": "mo fungˋ mo shuiˊ, mo ____ biongˇ liau+ laˋ!",
+          "answer_hanji": "可能",
+          "answer_hakka": "koˊ nen",
+          "options_hanji": "[\"可能\", \"公園\", \"過去\", \"校長\"]",
+          "options_hakka": "[\"koˊ nen\", \"haˋ loi\", \"gaiˋ er\", \"oˋ shiˊ\"]",
+          "big_category": "基礎級",
+          "small_category": "4事物狀態與變化"
+        },
+        {
+          "lex_id": "4-3",
+          "sense_id": "4-3-1",
+          "lex_hanji": "開始",
+          "lex_hakka": "koiˋ shiˊ",
+          "lex_audio": "海陸-基礎級-詞彙-04-003.mp3",
+          "ex_hanji": "比賽開始！遽遽走！",
+          "ex_hakka": "biˊ soiˇ koiˋ shiˊ! giag giag zeuˊ!",
+          "ex_mandarin": "比賽開始！快點跑！",
+          "ex_audio": "海陸-基礎級-例句-04-003.mp3",
+          "target_tokens": "[\"biˊ\", \"soiˇ\", \"koiˋ\", \"shiˊ!\", \"giag\", \"giag\", \"zeuˊ!\"]",
+          "token_hanji": "[\"比\", \"賽\", \"開\", \"始\", \"遽\", \"遽\", \"走\"]",
+          "token_lex_ids": "[\"\", \"16-31\", \"3-27\", \"\", \"\", \"\", \"3-49\"]",
+          "token_audio": "[\"\", \"海陸-基礎級-詞彙-16-031.mp3\", \"海陸-基礎級-詞彙-03-027.mp3\", \"\", \"\", \"\", \"海陸-基礎級-詞彙-03-049.mp3\"]",
+          "cloze_hanji": "比賽____！遽遽走！",
+          "cloze_hakka": "biˊ soiˇ ____! giag giag zeuˊ!",
+          "answer_hanji": "開始",
+          "answer_hakka": "koiˋ shiˊ",
+          "options_hanji": "[\"開始\", \"開學\", \"公園\", \"過去\"]",
+          "options_hakka": "[\"koiˋ shiˊ\", \"koiˋ hogˋ\", \"pi+ kungˋ\", \"gauˇ shid\"]",
+          "big_category": "基礎級",
+          "small_category": "4事物狀態與變化"
+        }
+      ]
+    },
+    {
+      "schema_id": 9,
+      "headers": [
+        "source_key",
+        "item_type",
+        "source_lex_id",
+        "source_sense_id",
+        "big_category",
+        "small_category",
+        "text_hanji",
+        "text_hakka",
+        "text_mandarin",
+        "audio_id",
+        "token_index",
+        "token_hanji",
+        "token_hakka",
+        "current_lex_id",
+        "status",
+        "reason_zh",
+        "rule_hanji_hakka_pair_required",
+        "rule_case_insensitive",
+        "rule_tone_sensitive",
+        "rule_longest_hanji_first",
+        "candidate_count",
+        "candidate_lex_ids",
+        "candidate_pairs",
+        "candidates_json"
+      ],
+      "count": 18,
+      "example_files": [
+        "hailu/basic/csv/theme_bank/_reports/ambiguous_tokens.csv",
+        "hailu/basic/csv/theme_bank/_reports/all_problem_tokens.csv",
+        "hailu/basic/csv/theme_bank/_reports/unmatched_tokens.csv",
+        "hailu/intermediate/csv/theme_bank/_reports/ambiguous_tokens.csv",
+        "hailu/intermediate/csv/theme_bank/_reports/all_problem_tokens.csv"
+      ],
+      "sample_rows": [
+        {
+          "source_key": "sent:1-4:1-4-1:海陸-基礎級-例句-01-004-02.mp3",
+          "item_type": "例句",
+          "source_lex_id": "1-4",
+          "source_sense_id": "1-4-1",
+          "big_category": "基礎級",
+          "small_category": "1人體與醫療",
+          "text_hanji": "這菜無洩藥仔，做得安心食。",
+          "text_hakka": "liaˊ coiˇ mo siedˋ rhogˋ er, zoˇ ded onˋ simˋ shidˋ.",
+          "text_mandarin": "這菜沒有噴農藥，可以放心食用。",
+          "audio_id": "海陸-基礎級-例句-01-004-02.mp3",
+          "token_index": "2",
+          "token_hanji": "無",
+          "token_hakka": "mo",
+          "current_lex_id": "",
+          "status": "AMBIGUOUS_MATCH",
+          "reason_zh": "相同漢字與相同客語標音仍對應多個不同 lex_id，依規則不自動選擇",
+          "rule_hanji_hakka_pair_required": "True",
+          "rule_case_insensitive": "True",
+          "rule_tone_sensitive": "True",
+          "rule_longest_hanji_first": "True",
+          "candidate_count": "2",
+          "candidate_lex_ids": "17-14 | 18-34",
+          "candidate_pairs": "無｜mo | 無｜mo",
+          "candidates_json": "[{\"lex_id\": \"17-14\", \"hanji\": \"無\", \"hakka\": \"mo\", \"variants\": [\"mo\"], \"audio\": \"海陸-基礎級-詞彙-17-014.mp3\", \"meaning\": \"…嗎？\"}, {\"lex_id\": \"18-34\", \"hanji\": \"無\", \"hakka\": \"mo\", \"variants\": [\"mo\"], \"audio\": \"海陸-基礎級-詞彙-18-034.mp3\", \"meaning\": \"沒有\"}]"
+        },
+        {
+          "source_key": "sent:1-5:1-5-1:海陸-基礎級-例句-01-005.mp3",
+          "item_type": "例句",
+          "source_lex_id": "1-5",
+          "source_sense_id": "1-5-1",
+          "big_category": "基礎級",
+          "small_category": "1人體與醫療",
+          "text_hanji": "今晡日先生無摎人看病。",
+          "text_hakka": "gimˋ buˋ ngid sinˋ sangˋ mo lauˋ ngin konˇ piang+.",
+          "text_mandarin": "今天醫生沒替人看病。",
+          "audio_id": "海陸-基礎級-例句-01-005.mp3",
+          "token_index": "2",
+          "token_hanji": "無",
+          "token_hakka": "mo",
+          "current_lex_id": "",
+          "status": "AMBIGUOUS_MATCH",
+          "reason_zh": "相同漢字與相同客語標音仍對應多個不同 lex_id，依規則不自動選擇",
+          "rule_hanji_hakka_pair_required": "True",
+          "rule_case_insensitive": "True",
+          "rule_tone_sensitive": "True",
+          "rule_longest_hanji_first": "True",
+          "candidate_count": "2",
+          "candidate_lex_ids": "17-14 | 18-34",
+          "candidate_pairs": "無｜mo | 無｜mo",
+          "candidates_json": "[{\"lex_id\": \"17-14\", \"hanji\": \"無\", \"hakka\": \"mo\", \"variants\": [\"mo\"], \"audio\": \"海陸-基礎級-詞彙-17-014.mp3\", \"meaning\": \"…嗎？\"}, {\"lex_id\": \"18-34\", \"hanji\": \"無\", \"hakka\": \"mo\", \"variants\": [\"mo\"], \"audio\": \"海陸-基礎級-詞彙-18-034.mp3\", \"meaning\": \"沒有\"}]"
+        },
+        {
+          "source_key": "sent:1-8:1-8-1:海陸-基礎級-例句-01-008.mp3",
+          "item_type": "例句",
+          "source_lex_id": "1-8",
+          "source_sense_id": "1-8-1",
+          "big_category": "基礎級",
+          "small_category": "1人體與醫療",
+          "text_hanji": "佢去便所屙屎，你愛等一下無？",
+          "text_hakka": "gi hiˇ pien+ soˊ oˋ shiˊ, ngi oiˇ denˊ rhid ha+ mo?",
+          "text_mandarin": "他去廁所大便，你要等一下嗎？",
+          "audio_id": "海陸-基礎級-例句-01-008.mp3",
+          "token_index": "9",
+          "token_hanji": "無",
+          "token_hakka": "mo",
+          "current_lex_id": "",
+          "status": "AMBIGUOUS_MATCH",
+          "reason_zh": "相同漢字與相同客語標音仍對應多個不同 lex_id，依規則不自動選擇",
+          "rule_hanji_hakka_pair_required": "True",
+          "rule_case_insensitive": "True",
+          "rule_tone_sensitive": "True",
+          "rule_longest_hanji_first": "True",
+          "candidate_count": "2",
+          "candidate_lex_ids": "17-14 | 18-34",
+          "candidate_pairs": "無｜mo | 無｜mo",
+          "candidates_json": "[{\"lex_id\": \"17-14\", \"hanji\": \"無\", \"hakka\": \"mo\", \"variants\": [\"mo\"], \"audio\": \"海陸-基礎級-詞彙-17-014.mp3\", \"meaning\": \"…嗎？\"}, {\"lex_id\": \"18-34\", \"hanji\": \"無\", \"hakka\": \"mo\", \"variants\": [\"mo\"], \"audio\": \"海陸-基礎級-詞彙-18-034.mp3\", \"meaning\": \"沒有\"}]"
+        }
+      ]
+    },
+    {
+      "schema_id": 10,
+      "headers": [
+        "scope",
+        "key",
+        "count"
+      ],
+      "count": 6,
+      "example_files": [
+        "hailu/basic/csv/theme_bank/_reports/report_summary.csv",
+        "hailu/intermediate/csv/theme_bank/_reports/report_summary.csv",
+        "hailu/elementary/csv/theme_bank/_reports/report_summary.csv",
+        "sixian/basic/csv/theme_bank/_reports/report_summary.csv",
+        "sixian/intermediate/csv/theme_bank/_reports/report_summary.csv"
+      ],
+      "sample_rows": [
+        {
+          "scope": "TOTAL",
+          "key": "all_problem_tokens",
+          "count": "1254"
+        },
+        {
+          "scope": "TOTAL",
+          "key": "unmatched_tokens",
+          "count": "1084"
+        },
+        {
+          "scope": "TOTAL",
+          "key": "ambiguous_tokens",
+          "count": "170"
+        }
+      ]
+    },
+    {
+      "schema_id": 11,
+      "headers": [
+        "source_key",
+        "item_type",
+        "source_lex_id",
+        "source_sense_id",
+        "big_category",
+        "small_category",
+        "text_hanji",
+        "text_hakka",
+        "text_mandarin",
+        "audio_id",
+        "token_index",
+        "token_hanji",
+        "token_hakka",
+        "current_lex_id",
+        "status",
+        "reason_zh",
+        "rule_hanji_hakka_pair_required",
+        "rule_case_insensitive",
+        "rule_tone_sensitive",
+        "rule_longest_hanji_first",
+        "candidate_count",
+        "candidate_lex_ids",
+        "candidate_pairs",
+        "candidates_json",
+        "candidate_rank",
+        "candidate_lex_id",
+        "candidate_hanji",
+        "candidate_hakka",
+        "candidate_variants",
+        "candidate_meaning",
+        "candidate_audio"
+      ],
+      "count": 6,
+      "example_files": [
+        "hailu/basic/csv/theme_bank/_reports/ambiguous_candidates_expanded.csv",
+        "hailu/intermediate/csv/theme_bank/_reports/ambiguous_candidates_expanded.csv",
+        "hailu/elementary/csv/theme_bank/_reports/ambiguous_candidates_expanded.csv",
+        "sixian/basic/csv/theme_bank/_reports/ambiguous_candidates_expanded.csv",
+        "sixian/intermediate/csv/theme_bank/_reports/ambiguous_candidates_expanded.csv"
+      ],
+      "sample_rows": [
+        {
+          "source_key": "sent:1-4:1-4-1:海陸-基礎級-例句-01-004-02.mp3",
+          "item_type": "例句",
+          "source_lex_id": "1-4",
+          "source_sense_id": "1-4-1",
+          "big_category": "基礎級",
+          "small_category": "1人體與醫療",
+          "text_hanji": "這菜無洩藥仔，做得安心食。",
+          "text_hakka": "liaˊ coiˇ mo siedˋ rhogˋ er, zoˇ ded onˋ simˋ shidˋ.",
+          "text_mandarin": "這菜沒有噴農藥，可以放心食用。",
+          "audio_id": "海陸-基礎級-例句-01-004-02.mp3",
+          "token_index": "2",
+          "token_hanji": "無",
+          "token_hakka": "mo",
+          "current_lex_id": "",
+          "status": "AMBIGUOUS_MATCH",
+          "reason_zh": "相同漢字與相同客語標音仍對應多個不同 lex_id，依規則不自動選擇",
+          "rule_hanji_hakka_pair_required": "True",
+          "rule_case_insensitive": "True",
+          "rule_tone_sensitive": "True",
+          "rule_longest_hanji_first": "True",
+          "candidate_count": "2",
+          "candidate_lex_ids": "17-14 | 18-34",
+          "candidate_pairs": "無｜mo | 無｜mo",
+          "candidates_json": "[{\"lex_id\": \"17-14\", \"hanji\": \"無\", \"hakka\": \"mo\", \"variants\": [\"mo\"], \"audio\": \"海陸-基礎級-詞彙-17-014.mp3\", \"meaning\": \"…嗎？\"}, {\"lex_id\": \"18-34\", \"hanji\": \"無\", \"hakka\": \"mo\", \"variants\": [\"mo\"], \"audio\": \"海陸-基礎級-詞彙-18-034.mp3\", \"meaning\": \"沒有\"}]",
+          "candidate_rank": "1",
+          "candidate_lex_id": "17-14",
+          "candidate_hanji": "無",
+          "candidate_hakka": "mo",
+          "candidate_variants": "[\"mo\"]",
+          "candidate_meaning": "…嗎？",
+          "candidate_audio": "海陸-基礎級-詞彙-17-014.mp3"
+        },
+        {
+          "source_key": "sent:1-4:1-4-1:海陸-基礎級-例句-01-004-02.mp3",
+          "item_type": "例句",
+          "source_lex_id": "1-4",
+          "source_sense_id": "1-4-1",
+          "big_category": "基礎級",
+          "small_category": "1人體與醫療",
+          "text_hanji": "這菜無洩藥仔，做得安心食。",
+          "text_hakka": "liaˊ coiˇ mo siedˋ rhogˋ er, zoˇ ded onˋ simˋ shidˋ.",
+          "text_mandarin": "這菜沒有噴農藥，可以放心食用。",
+          "audio_id": "海陸-基礎級-例句-01-004-02.mp3",
+          "token_index": "2",
+          "token_hanji": "無",
+          "token_hakka": "mo",
+          "current_lex_id": "",
+          "status": "AMBIGUOUS_MATCH",
+          "reason_zh": "相同漢字與相同客語標音仍對應多個不同 lex_id，依規則不自動選擇",
+          "rule_hanji_hakka_pair_required": "True",
+          "rule_case_insensitive": "True",
+          "rule_tone_sensitive": "True",
+          "rule_longest_hanji_first": "True",
+          "candidate_count": "2",
+          "candidate_lex_ids": "17-14 | 18-34",
+          "candidate_pairs": "無｜mo | 無｜mo",
+          "candidates_json": "[{\"lex_id\": \"17-14\", \"hanji\": \"無\", \"hakka\": \"mo\", \"variants\": [\"mo\"], \"audio\": \"海陸-基礎級-詞彙-17-014.mp3\", \"meaning\": \"…嗎？\"}, {\"lex_id\": \"18-34\", \"hanji\": \"無\", \"hakka\": \"mo\", \"variants\": [\"mo\"], \"audio\": \"海陸-基礎級-詞彙-18-034.mp3\", \"meaning\": \"沒有\"}]",
+          "candidate_rank": "2",
+          "candidate_lex_id": "18-34",
+          "candidate_hanji": "無",
+          "candidate_hakka": "mo",
+          "candidate_variants": "[\"mo\"]",
+          "candidate_meaning": "沒有",
+          "candidate_audio": "海陸-基礎級-詞彙-18-034.mp3"
+        },
+        {
+          "source_key": "sent:1-5:1-5-1:海陸-基礎級-例句-01-005.mp3",
+          "item_type": "例句",
+          "source_lex_id": "1-5",
+          "source_sense_id": "1-5-1",
+          "big_category": "基礎級",
+          "small_category": "1人體與醫療",
+          "text_hanji": "今晡日先生無摎人看病。",
+          "text_hakka": "gimˋ buˋ ngid sinˋ sangˋ mo lauˋ ngin konˇ piang+.",
+          "text_mandarin": "今天醫生沒替人看病。",
+          "audio_id": "海陸-基礎級-例句-01-005.mp3",
+          "token_index": "2",
+          "token_hanji": "無",
+          "token_hakka": "mo",
+          "current_lex_id": "",
+          "status": "AMBIGUOUS_MATCH",
+          "reason_zh": "相同漢字與相同客語標音仍對應多個不同 lex_id，依規則不自動選擇",
+          "rule_hanji_hakka_pair_required": "True",
+          "rule_case_insensitive": "True",
+          "rule_tone_sensitive": "True",
+          "rule_longest_hanji_first": "True",
+          "candidate_count": "2",
+          "candidate_lex_ids": "17-14 | 18-34",
+          "candidate_pairs": "無｜mo | 無｜mo",
+          "candidates_json": "[{\"lex_id\": \"17-14\", \"hanji\": \"無\", \"hakka\": \"mo\", \"variants\": [\"mo\"], \"audio\": \"海陸-基礎級-詞彙-17-014.mp3\", \"meaning\": \"…嗎？\"}, {\"lex_id\": \"18-34\", \"hanji\": \"無\", \"hakka\": \"mo\", \"variants\": [\"mo\"], \"audio\": \"海陸-基礎級-詞彙-18-034.mp3\", \"meaning\": \"沒有\"}]",
+          "candidate_rank": "1",
+          "candidate_lex_id": "17-14",
+          "candidate_hanji": "無",
+          "candidate_hakka": "mo",
+          "candidate_variants": "[\"mo\"]",
+          "candidate_meaning": "…嗎？",
+          "candidate_audio": "海陸-基礎級-詞彙-17-014.mp3"
+        }
+      ]
+    },
+    {
+      "schema_id": 12,
+      "headers": [
+        "item_type",
+        "lex_id",
+        "sense_id",
+        "difficulty",
+        "text_hanji",
+        "text_hakka",
+        "text_mandarin",
+        "audio_id",
+        "target_tokens",
+        "token_hanji",
+        "token_lex_ids",
+        "token_audio",
+        "big_category",
+        "small_category",
+        "lookup_status",
+        "token_statuses",
+        "token_candidates_json"
+      ],
+      "count": 106,
+      "example_files": [
+        "hailu/basic/csv/theme_bank/基礎級/4事物狀態與變化.csv",
+        "hailu/basic/csv/theme_bank/基礎級/16數詞量詞.csv",
+        "hailu/basic/csv/theme_bank/基礎級/15代詞.csv",
+        "hailu/basic/csv/theme_bank/基礎級/8生物.csv",
+        "hailu/basic/csv/theme_bank/基礎級/6社會關係與行為.csv"
+      ],
+      "sample_rows": [
+        {
+          "item_type": "單字",
+          "lex_id": "4-1",
+          "sense_id": "4-1-1",
+          "difficulty": "1",
+          "text_hanji": "出",
+          "text_hakka": "chud",
+          "text_mandarin": "",
+          "audio_id": "海陸-基礎級-詞彙-04-001.mp3",
+          "target_tokens": "[\"chud\"]",
+          "token_hanji": "[\"出\"]",
+          "token_lex_ids": "[\"4-1\"]",
+          "token_audio": "[\"海陸-基礎級-詞彙-04-001.mp3\"]",
+          "big_category": "基礎級",
+          "small_category": "4事物狀態與變化",
+          "lookup_status": "ready",
+          "token_statuses": "[\"OK\"]",
+          "token_candidates_json": "[[]]"
+        },
+        {
+          "item_type": "單字",
+          "lex_id": "4-2",
+          "sense_id": "4-2-1",
+          "difficulty": "1",
+          "text_hanji": "可能",
+          "text_hakka": "koˊ nen",
+          "text_mandarin": "",
+          "audio_id": "海陸-基礎級-詞彙-04-002.mp3",
+          "target_tokens": "[\"koˊ nen\"]",
+          "token_hanji": "[\"可能\"]",
+          "token_lex_ids": "[\"4-2\"]",
+          "token_audio": "[\"海陸-基礎級-詞彙-04-002.mp3\"]",
+          "big_category": "基礎級",
+          "small_category": "4事物狀態與變化",
+          "lookup_status": "ready",
+          "token_statuses": "[\"OK\"]",
+          "token_candidates_json": "[[]]"
+        },
+        {
+          "item_type": "單字",
+          "lex_id": "4-3",
+          "sense_id": "4-3-1",
+          "difficulty": "1",
+          "text_hanji": "開始",
+          "text_hakka": "koiˋ shiˊ",
+          "text_mandarin": "",
+          "audio_id": "海陸-基礎級-詞彙-04-003.mp3",
+          "target_tokens": "[\"koiˋ shiˊ\"]",
+          "token_hanji": "[\"開始\"]",
+          "token_lex_ids": "[\"4-3\"]",
+          "token_audio": "[\"海陸-基礎級-詞彙-04-003.mp3\"]",
+          "big_category": "基礎級",
+          "small_category": "4事物狀態與變化",
+          "lookup_status": "ready",
+          "token_statuses": "[\"OK\"]",
+          "token_candidates_json": "[[]]"
+        }
+      ]
+    },
+    {
+      "schema_id": 13,
+      "headers": [
+        "schema_version",
+        "import_key",
+        "question_type",
+        "source_example_id",
+        "status",
+        "hanji_sentence",
+        "chinese_sentence",
+        "hakka_sentence",
+        "sentence_audio",
+        "target_lex_id",
+        "target_sense_id",
+        "target_tokens",
+        "choices_json",
+        "hanji_choices_json",
+        "chinese_choices_json",
+        "token_audio",
+        "token_hanji",
+        "chinese_tokens",
+        "big_category",
+        "small_category",
+        "token_lex_ids"
+      ],
+      "count": 106,
+      "example_files": [
+        "hailu/basic/csv/wordtile/基礎級/4事物狀態與變化.csv",
+        "hailu/basic/csv/wordtile/基礎級/16數詞量詞.csv",
+        "hailu/basic/csv/wordtile/基礎級/15代詞.csv",
+        "hailu/basic/csv/wordtile/基礎級/8生物.csv",
+        "hailu/basic/csv/wordtile/基礎級/6社會關係與行為.csv"
+      ],
+      "sample_rows": [
+        {
+          "schema_version": "2",
+          "import_key": "wordtile_be8f25a4d8ce4a38c15720e2",
+          "question_type": "wordtile_example",
+          "source_example_id": "wordtile_ex_be8f25a4d8ce4a38c15720e2",
+          "status": "active",
+          "hanji_sentence": "熱到緊出汗。",
+          "chinese_sentence": "熱得一直出汗。",
+          "hakka_sentence": "ngiedˋ doˇ ginˊ chud hon+.",
+          "sentence_audio": "海陸-基礎級-例句-04-001.mp3",
+          "target_lex_id": "4-1",
+          "target_sense_id": "4-1-1",
+          "target_tokens": "[\"ngiedˋ\", \"doˇ\", \"ginˊ\", \"chud\", \"hon+.\"]",
+          "choices_json": "[\"voi+\", \"fuiˋ\", \"chu+\", \"ginˊ\", \"chud\", \"chidˋ\", \"hon+.\", \"ngiedˋ\", \"doˇ\"]",
+          "hanji_choices_json": "[\"熱\", \"直\", \"會\", \"衫\", \"箸\", \"汗\", \"到\", \"出\", \"緊\"]",
+          "chinese_choices_json": "[\"去年\", \"。\", \"出汗\", \"講\", \"一直\", \"熱得\", \"很辣\", \"一路\"]",
+          "token_audio": "[\"海陸-基礎級-詞彙-05-045.mp3\", \"海陸-基礎級-詞彙-16-006.mp3\", \"\", \"海陸-基礎級-詞彙-04-001.mp3\", \"\"]",
+          "token_hanji": "[\"熱\", \"到\", \"緊\", \"出\", \"汗\"]",
+          "chinese_tokens": "[\"熱得\", \"一直\", \"出汗\", \"。\"]",
+          "big_category": "基礎級",
+          "small_category": "4事物狀態與變化",
+          "token_lex_ids": "[\"5-45\", \"16-6\", \"\", \"4-1\", \"\"]"
+        },
+        {
+          "schema_version": "2",
+          "import_key": "wordtile_81d1fecf052d2df618d32911",
+          "question_type": "wordtile_example",
+          "source_example_id": "wordtile_ex_81d1fecf052d2df618d32911",
+          "status": "active",
+          "hanji_sentence": "無風無水，無可能放尞啦！",
+          "chinese_sentence": "無風無雨，不可能放假啦！",
+          "hakka_sentence": "mo fungˋ mo shuiˊ, mo koˊ nen biongˇ liau+ laˋ!",
+          "sentence_audio": "海陸-基礎級-例句-04-002.mp3",
+          "target_lex_id": "4-2",
+          "target_sense_id": "4-2-1",
+          "target_tokens": "[\"mo\", \"fungˋ\", \"mo\", \"shuiˊ,\", \"mo\", \"koˊ\", \"nen\", \"biongˇ\", \"liau+\", \"laˋ!\"]",
+          "choices_json": "[\"koˇ\", \"biongˇ\", \"mo\", \"er\", \"mo\", \"liau+\", \"laˋ!\", \"nen\", \"nan\", \"mo\", \"chud\", \"koˊ\", \"shuiˊ,\", \"fungˋ\"]",
+          "hanji_choices_json": "[\"能\", \"可\", \"放\", \"風\", \"水\", \"無\", \"果子\", \"出\", \"尞\", \"啦\", \"無\", \"笑\", \"難\", \"無\"]",
+          "chinese_choices_json": "[\"一疊紙\", \"醬油\", \"！\", \"不\", \"兩點\", \"沒有\", \"無雨\", \"可能\", \"無風\", \"放假\", \"，\", \"啦\"]",
+          "token_audio": "[\"海陸-基礎級-詞彙-17-014.mp3\", \"海陸-基礎級-詞彙-09-004.mp3\", \"海陸-基礎級-詞彙-17-014.mp3\", \"海陸-基礎級-詞彙-09-007.mp3\", \"海陸-基礎級-詞彙-17-014.mp3\", \"\", \"\", \"海陸-基礎級-詞彙-03-003.mp3\", \"海陸-基礎級-詞彙-13-017.mp3\", \"\"]",
+          "token_hanji": "[\"無\", \"風\", \"無\", \"水\", \"無\", \"可\", \"能\", \"放\", \"尞\", \"啦\"]",
+          "chinese_tokens": "[\"無風\", \"無雨\", \"，\", \"不\", \"可能\", \"放假\", \"啦\", \"！\"]",
+          "big_category": "基礎級",
+          "small_category": "4事物狀態與變化",
+          "token_lex_ids": "[\"17-14\", \"9-4\", \"17-14\", \"9-7\", \"17-14\", \"\", \"\", \"3-3\", \"13-17\", \"\"]"
+        },
+        {
+          "schema_version": "2",
+          "import_key": "wordtile_32a00efd7704b2e5a78a405c",
+          "question_type": "wordtile_example",
+          "source_example_id": "wordtile_ex_32a00efd7704b2e5a78a405c",
+          "status": "active",
+          "hanji_sentence": "比賽開始！遽遽走！",
+          "chinese_sentence": "比賽開始！快點跑！",
+          "hakka_sentence": "biˊ soiˇ koiˋ shiˊ! giag giag zeuˊ!",
+          "sentence_audio": "海陸-基礎級-例句-04-003.mp3",
+          "target_lex_id": "4-3",
+          "target_sense_id": "4-3-1",
+          "target_tokens": "[\"biˊ\", \"soiˇ\", \"koiˋ\", \"shiˊ!\", \"giag\", \"giag\", \"zeuˊ!\"]",
+          "choices_json": "[\"zeuˊ!\", \"piang+\", \"giag\", \"koiˋ\", \"biˊ\", \"soiˇ\", \"shiˊ!\", \"giag\", \"ciongˇ\", \"kienˋ\", \"kiangˋ\"]",
+          "hanji_choices_json": "[\"雲\", \"始\", \"開\", \"像\", \"比\", \"牽\", \"賽\", \"遽\", \"走\", \"遽\", \"輕\"]",
+          "chinese_choices_json": "[\"肚臍\", \"下去\", \"比賽\", \"！\", \"開始\", \"跑\", \"！\", \"阿姨\", \"眼淚\", \"快點\"]",
+          "token_audio": "[\"\", \"海陸-基礎級-詞彙-16-031.mp3\", \"海陸-基礎級-詞彙-03-027.mp3\", \"\", \"\", \"\", \"海陸-基礎級-詞彙-03-049.mp3\"]",
+          "token_hanji": "[\"比\", \"賽\", \"開\", \"始\", \"遽\", \"遽\", \"走\"]",
+          "chinese_tokens": "[\"比賽\", \"開始\", \"！\", \"快點\", \"跑\", \"！\"]",
+          "big_category": "基礎級",
+          "small_category": "4事物狀態與變化",
+          "token_lex_ids": "[\"\", \"16-31\", \"3-27\", \"\", \"\", \"\", \"3-49\"]"
+        }
+      ]
+    },
+    {
+      "schema_id": 14,
+      "headers": [
+        "lex_id",
+        "sense_id",
+        "ex_hanji",
+        "ex_hakka",
+        "ex_huayu",
+        "ex_audio",
+        "filter_reasons",
+        "hanji_char_count",
+        "huayu_char_count"
+      ],
+      "count": 4,
+      "example_files": [
+        "hailu/intermediate/csv/typein/_filtered_typein_questions.csv",
+        "hailu/elementary/csv/typein/_filtered_typein_questions.csv",
+        "sixian/intermediate/csv/typein/_filtered_typein_questions.csv",
+        "sixian/elementary/csv/typein/_filtered_typein_questions.csv"
+      ],
+      "sample_rows": [
+        {
+          "lex_id": "4-115",
+          "sense_id": "4-115-1",
+          "ex_hanji": "家無念念公，項項空；家無念念婆，項項無。",
+          "ex_hakka": "gaˋ mo ngiam+ ngiam+ gungˋ, hong+ hong+ kungˋ; gaˋ mo ngiam+ ngiam+ po, hong+ hong+ mo.",
+          "ex_huayu": "家裡沒有嘮叨不休的人，樣樣空。意為若有老人家在身邊耳提面命，提供人生經驗，那麼做事成功的機會就會增加。",
+          "ex_audio": "海陸-中級-例句-04-115-01.mp3",
+          "filter_reasons": "HUAYU_OVER_MAX",
+          "hanji_char_count": "16",
+          "huayu_char_count": "46"
+        },
+        {
+          "lex_id": "4-131",
+          "sense_id": "4-131-1",
+          "ex_hanji": "貓徙竇",
+          "ex_hakka": "ngiauˇ saiˊ deuˇ",
+          "ex_huayu": "母貓生小貓後，若是發現環境對小貓有危險就馬上將小貓銜至較安全處；用以比喻一個人在生活或工作上不甚穩定，常有調動。",
+          "ex_audio": "海陸-中級-例句-04-131-02.mp3",
+          "filter_reasons": "HUAYU_OVER_MAX",
+          "hanji_char_count": "3",
+          "huayu_char_count": "52"
+        },
+        {
+          "lex_id": "7-24",
+          "sense_id": "7-24-1",
+          "ex_hanji": "該條巷路仔有一搭地泥，好點點漯一隻大窟。",
+          "ex_hakka": "gai tiau hong+ lu+ er rhiuˋ rhid dabˋ ti+ nai, hoˊ diamˊ diamˊ lab rhid zhag tai+ fud.",
+          "ex_huayu": "那條巷子上有一處地面，好端端突然陷下一個大窟窿。",
+          "ex_audio": "海陸-中級-例句-07-024.mp3",
+          "filter_reasons": "HUAYU_OVER_MAX",
+          "hanji_char_count": "18",
+          "huayu_char_count": "22"
+        }
+      ]
+    },
+    {
+      "schema_id": 15,
+      "headers": [
+        "filter_reason",
+        "hanji_char_count",
+        "hanji_sentence",
+        "hakka_sentence",
+        "chinese_sentence",
+        "sentence_audio",
+        "lex_id",
+        "sense_id",
+        "categories"
+      ],
+      "count": 4,
+      "example_files": [
+        "hailu/intermediate/csv/wordtile/_filtered_wordtile_questions.csv",
+        "hailu/elementary/csv/wordtile/_filtered_wordtile_questions.csv",
+        "sixian/intermediate/csv/wordtile/_filtered_wordtile_questions.csv",
+        "sixian/elementary/csv/wordtile/_filtered_wordtile_questions.csv"
+      ],
+      "sample_rows": [
+        {
+          "filter_reason": "HANJI_OVER_20",
+          "hanji_char_count": "25",
+          "hanji_sentence": "你恁樣做係有一息失面子个事情，毋過比失人禮又較好兜仔。",
+          "hakka_sentence": "ngi an ngiong zoˇ heˇ rhiuˋ rhid sid shid mienˇ ziiˊ gaiˇ sii+ cin, m goˇ biˊ shid ngin liˋ rhiu+ haˇ hoˊ deuˋ er.",
+          "chinese_sentence": "你這樣做是有一點沒面子的事情，不過比起對人失禮又好一點。",
+          "sentence_audio": "海陸-中級-例句-07-033.mp3",
+          "lex_id": "7-33",
+          "sense_id": "7-33-1",
+          "categories": "7事物狀態與變化"
+        },
+        {
+          "filter_reason": "HANJI_OVER_20",
+          "hanji_char_count": "25",
+          "hanji_sentence": "頭擺還有補鑊頭个人，這下連補衫、補皮鞋个人就罕得看著咧。",
+          "hakka_sentence": "teu baiˊ han rhiuˋ buˊ vogˋ teu gaiˇ ngin, liaˊ ha+ lien buˊ samˋ 、 buˊ pi hai gaiˇ ngin ciu+ hanˊ ded konˇ doˊ leˋ.",
+          "chinese_sentence": "從前還有補鍋子的人，現在連補衣服、補皮鞋的人都很少見到了。",
+          "sentence_audio": "海陸-中級-例句-08-008.mp3",
+          "lex_id": "8-8",
+          "sense_id": "8-8-1",
+          "categories": "8居家生活"
+        },
+        {
+          "filter_reason": "HANJI_OVER_20",
+          "hanji_char_count": "23",
+          "hanji_sentence": "𠊎姆个記才特別好，七十年前个事，到今還記到清清楚楚。",
+          "hakka_sentence": "ngai meˋ gaiˇ giˇ coi tidˋ piedˋ hoˊ, cid shibˋ ngien cien gaiˇ sii+, doˇ gimˋ han giˇ doˇ cinˋ cinˋ cuˊ cuˊ.",
+          "chinese_sentence": "我母親的記性特別好，七十年前的事，至今還記得一清二楚。",
+          "sentence_audio": "海陸-中級-例句-09-043.mp3",
+          "lex_id": "9-43",
+          "sense_id": "9-43-1",
+          "categories": "9抽象概念與形容"
+        }
+      ]
+    }
+  ],
+  "json_previews": {
+    "hailu/basic/sentence_audio_manifest.json": {
+      "type": "dict",
+      "total_keys": 554,
+      "preview": [
+        {
+          "key": "海陸-基礎級-例句-01-001",
+          "value": {
+            "gs": "gs://taiwan-talk.firebasestorage.app/audio/hakka/hailu/basic/sentences/海陸-基礎級-例句-01-001.mp3",
+            "url": "https://firebasestorage.googleapis.com/v0/b/taiwan-talk.firebasestorage.app/o/audio%2Fhakka%2Fhailu%2Fbasic%2Fsentences%2F%E6%B5%B7%E9%99%B8-%E5%9F%BA%E7%A4%8E%E7%B4%9A-%E4%BE%8B%E5%8F%A5-01-001.mp3?alt=media&token=615df769-f6ed-4927-8f03-15cb5d1010d9",
+            "filename": "海陸-基礎級-例句-01-001.mp3"
+          }
+        },
+        {
+          "key": "海陸-基礎級-例句-01-002",
+          "value": {
+            "gs": "gs://taiwan-talk.firebasestorage.app/audio/hakka/hailu/basic/sentences/海陸-基礎級-例句-01-002.mp3",
+            "url": "https://firebasestorage.googleapis.com/v0/b/taiwan-talk.firebasestorage.app/o/audio%2Fhakka%2Fhailu%2Fbasic%2Fsentences%2F%E6%B5%B7%E9%99%B8-%E5%9F%BA%E7%A4%8E%E7%B4%9A-%E4%BE%8B%E5%8F%A5-01-002.mp3?alt=media&token=32c98c4f-58dd-4941-bc7d-a2165bd51373",
+            "filename": "海陸-基礎級-例句-01-002.mp3"
+          }
+        },
+        {
+          "key": "海陸-基礎級-例句-01-003",
+          "value": {
+            "gs": "gs://taiwan-talk.firebasestorage.app/audio/hakka/hailu/basic/sentences/海陸-基礎級-例句-01-003.mp3",
+            "url": "https://firebasestorage.googleapis.com/v0/b/taiwan-talk.firebasestorage.app/o/audio%2Fhakka%2Fhailu%2Fbasic%2Fsentences%2F%E6%B5%B7%E9%99%B8-%E5%9F%BA%E7%A4%8E%E7%B4%9A-%E4%BE%8B%E5%8F%A5-01-003.mp3?alt=media&token=c4a525f9-d527-43db-a287-770ee0981809",
+            "filename": "海陸-基礎級-例句-01-003.mp3"
+          }
+        },
+        {
+          "key": "海陸-基礎級-例句-01-004-01",
+          "value": {
+            "gs": "gs://taiwan-talk.firebasestorage.app/audio/hakka/hailu/basic/sentences/海陸-基礎級-例句-01-004-01.mp3",
+            "url": "https://firebasestorage.googleapis.com/v0/b/taiwan-talk.firebasestorage.app/o/audio%2Fhakka%2Fhailu%2Fbasic%2Fsentences%2F%E6%B5%B7%E9%99%B8-%E5%9F%BA%E7%A4%8E%E7%B4%9A-%E4%BE%8B%E5%8F%A5-01-004-01.mp3?alt=media&token=137acf9c-11ed-4a9f-b85f-d736f80fb78e",
+            "filename": "海陸-基礎級-例句-01-004-01.mp3"
+          }
+        },
+        {
+          "key": "海陸-基礎級-例句-01-004-02",
+          "value": {
+            "gs": "gs://taiwan-talk.firebasestorage.app/audio/hakka/hailu/basic/sentences/海陸-基礎級-例句-01-004-02.mp3",
+            "url": "https://firebasestorage.googleapis.com/v0/b/taiwan-talk.firebasestorage.app/o/audio%2Fhakka%2Fhailu%2Fbasic%2Fsentences%2F%E6%B5%B7%E9%99%B8-%E5%9F%BA%E7%A4%8E%E7%B4%9A-%E4%BE%8B%E5%8F%A5-01-004-02.mp3?alt=media&token=b7e64a33-9918-43c4-93dc-2e0ef09c1349",
+            "filename": "海陸-基礎級-例句-01-004-02.mp3"
+          }
+        }
+      ]
+    },
+    "hailu/basic/words_audio_manifest.json": {
+      "type": "dict",
+      "total_keys": 483,
+      "preview": [
+        {
+          "key": "海陸-基礎級-詞彙-01-001",
+          "value": {
+            "gs": "gs://taiwan-talk.firebasestorage.app/audio/hakka/hailu/basic/words/海陸-基礎級-詞彙-01-001.mp3",
+            "url": "https://firebasestorage.googleapis.com/v0/b/taiwan-talk.firebasestorage.app/o/audio%2Fhakka%2Fhailu%2Fbasic%2Fwords%2F%E6%B5%B7%E9%99%B8-%E5%9F%BA%E7%A4%8E%E7%B4%9A-%E8%A9%9E%E5%BD%99-01-001.mp3?alt=media&token=8b6d4d6a-d825-4bc2-a55e-ee12f75626a6",
+            "filename": "海陸-基礎級-詞彙-01-001.mp3"
+          }
+        },
+        {
+          "key": "海陸-基礎級-詞彙-01-002",
+          "value": {
+            "gs": "gs://taiwan-talk.firebasestorage.app/audio/hakka/hailu/basic/words/海陸-基礎級-詞彙-01-002.mp3",
+            "url": "https://firebasestorage.googleapis.com/v0/b/taiwan-talk.firebasestorage.app/o/audio%2Fhakka%2Fhailu%2Fbasic%2Fwords%2F%E6%B5%B7%E9%99%B8-%E5%9F%BA%E7%A4%8E%E7%B4%9A-%E8%A9%9E%E5%BD%99-01-002.mp3?alt=media&token=bfb5d8ca-fdf1-4ed3-b666-bef0d58a0af6",
+            "filename": "海陸-基礎級-詞彙-01-002.mp3"
+          }
+        },
+        {
+          "key": "海陸-基礎級-詞彙-01-003",
+          "value": {
+            "gs": "gs://taiwan-talk.firebasestorage.app/audio/hakka/hailu/basic/words/海陸-基礎級-詞彙-01-003.mp3",
+            "url": "https://firebasestorage.googleapis.com/v0/b/taiwan-talk.firebasestorage.app/o/audio%2Fhakka%2Fhailu%2Fbasic%2Fwords%2F%E6%B5%B7%E9%99%B8-%E5%9F%BA%E7%A4%8E%E7%B4%9A-%E8%A9%9E%E5%BD%99-01-003.mp3?alt=media&token=0061b0c9-792f-4ba0-8a7c-a39923edb9bd",
+            "filename": "海陸-基礎級-詞彙-01-003.mp3"
+          }
+        },
+        {
+          "key": "海陸-基礎級-詞彙-01-004",
+          "value": {
+            "gs": "gs://taiwan-talk.firebasestorage.app/audio/hakka/hailu/basic/words/海陸-基礎級-詞彙-01-004.mp3",
+            "url": "https://firebasestorage.googleapis.com/v0/b/taiwan-talk.firebasestorage.app/o/audio%2Fhakka%2Fhailu%2Fbasic%2Fwords%2F%E6%B5%B7%E9%99%B8-%E5%9F%BA%E7%A4%8E%E7%B4%9A-%E8%A9%9E%E5%BD%99-01-004.mp3?alt=media&token=b6107c36-e415-4410-9e72-7656eb917325",
+            "filename": "海陸-基礎級-詞彙-01-004.mp3"
+          }
+        },
+        {
+          "key": "海陸-基礎級-詞彙-01-005",
+          "value": {
+            "gs": "gs://taiwan-talk.firebasestorage.app/audio/hakka/hailu/basic/words/海陸-基礎級-詞彙-01-005.mp3",
+            "url": "https://firebasestorage.googleapis.com/v0/b/taiwan-talk.firebasestorage.app/o/audio%2Fhakka%2Fhailu%2Fbasic%2Fwords%2F%E6%B5%B7%E9%99%B8-%E5%9F%BA%E7%A4%8E%E7%B4%9A-%E8%A9%9E%E5%BD%99-01-005.mp3?alt=media&token=51f49eb7-11a3-4e25-b6d9-f6eff8e2a767",
+            "filename": "海陸-基礎級-詞彙-01-005.mp3"
+          }
+        }
+      ]
+    },
+    "hailu/basic/profile.json": {
+      "type": "dict",
+      "total_keys": 15,
+      "preview": [
+        {
+          "key": "schema_version",
+          "value": 1
+        },
+        {
+          "key": "dialect",
+          "value": "hailu"
+        },
+        {
+          "key": "dialect_name",
+          "value": "海陸腔"
+        },
+        {
+          "key": "level",
+          "value": "basic"
+        },
+        {
+          "key": "level_name",
+          "value": "基礎級"
+        }
+      ]
+    },
+    "hailu/basic/lesson_map.json": {
+      "type": "dict",
+      "total_keys": 17,
+      "preview": [
+        {
+          "key": "1人體與醫療",
+          "value": 1
+        },
+        {
+          "key": "2心理活動與感覺",
+          "value": 2
+        },
+        {
+          "key": "3外在活動與動作",
+          "value": 3
+        },
+        {
+          "key": "4事物狀態與變化",
+          "value": 4
+        },
+        {
+          "key": "5抽象概念與形容",
+          "value": 5
+        }
+      ]
+    },
+    "hailu/intermediate/sentence_audio_manifest.json": {
+      "type": "dict",
+      "total_keys": 1891,
+      "preview": [
+        {
+          "key": "海陸-中級-例句-01-001",
+          "value": {
+            "gs": "gs://taiwan-talk.firebasestorage.app/audio/hakka/hailu/intermediate/sentences/海陸-中級-例句-01-001.mp3",
+            "url": "https://firebasestorage.googleapis.com/v0/b/taiwan-talk.firebasestorage.app/o/audio%2Fhakka%2Fhailu%2Fintermediate%2Fsentences%2F%E6%B5%B7%E9%99%B8-%E4%B8%AD%E7%B4%9A-%E4%BE%8B%E5%8F%A5-01-001.mp3?alt=media&token=1f540cc3-856f-443a-a613-6814fb07ebc6",
+            "filename": "海陸-中級-例句-01-001.mp3"
+          }
+        },
+        {
+          "key": "海陸-中級-例句-01-002",
+          "value": {
+            "gs": "gs://taiwan-talk.firebasestorage.app/audio/hakka/hailu/intermediate/sentences/海陸-中級-例句-01-002.mp3",
+            "url": "https://firebasestorage.googleapis.com/v0/b/taiwan-talk.firebasestorage.app/o/audio%2Fhakka%2Fhailu%2Fintermediate%2Fsentences%2F%E6%B5%B7%E9%99%B8-%E4%B8%AD%E7%B4%9A-%E4%BE%8B%E5%8F%A5-01-002.mp3?alt=media&token=f3908d3c-7129-4d5b-80d1-74bdd810ac72",
+            "filename": "海陸-中級-例句-01-002.mp3"
+          }
+        },
+        {
+          "key": "海陸-中級-例句-01-003",
+          "value": {
+            "gs": "gs://taiwan-talk.firebasestorage.app/audio/hakka/hailu/intermediate/sentences/海陸-中級-例句-01-003.mp3",
+            "url": "https://firebasestorage.googleapis.com/v0/b/taiwan-talk.firebasestorage.app/o/audio%2Fhakka%2Fhailu%2Fintermediate%2Fsentences%2F%E6%B5%B7%E9%99%B8-%E4%B8%AD%E7%B4%9A-%E4%BE%8B%E5%8F%A5-01-003.mp3?alt=media&token=dd0014ce-2a82-4341-af73-eb4ffd3c93ed",
+            "filename": "海陸-中級-例句-01-003.mp3"
+          }
+        },
+        {
+          "key": "海陸-中級-例句-01-004-01",
+          "value": {
+            "gs": "gs://taiwan-talk.firebasestorage.app/audio/hakka/hailu/intermediate/sentences/海陸-中級-例句-01-004-01.mp3",
+            "url": "https://firebasestorage.googleapis.com/v0/b/taiwan-talk.firebasestorage.app/o/audio%2Fhakka%2Fhailu%2Fintermediate%2Fsentences%2F%E6%B5%B7%E9%99%B8-%E4%B8%AD%E7%B4%9A-%E4%BE%8B%E5%8F%A5-01-004-01.mp3?alt=media&token=bfc07542-acd2-4439-94a6-4b06db166cd1",
+            "filename": "海陸-中級-例句-01-004-01.mp3"
+          }
+        },
+        {
+          "key": "海陸-中級-例句-01-004-02",
+          "value": {
+            "gs": "gs://taiwan-talk.firebasestorage.app/audio/hakka/hailu/intermediate/sentences/海陸-中級-例句-01-004-02.mp3",
+            "url": "https://firebasestorage.googleapis.com/v0/b/taiwan-talk.firebasestorage.app/o/audio%2Fhakka%2Fhailu%2Fintermediate%2Fsentences%2F%E6%B5%B7%E9%99%B8-%E4%B8%AD%E7%B4%9A-%E4%BE%8B%E5%8F%A5-01-004-02.mp3?alt=media&token=abbb5343-818e-42fb-9b1d-e609ced5e141",
+            "filename": "海陸-中級-例句-01-004-02.mp3"
+          }
+        }
+      ]
+    },
+    "hailu/intermediate/words_audio_manifest.json": {
+      "type": "dict",
+      "total_keys": 1690,
+      "preview": [
+        {
+          "key": "海陸-中級-詞彙-01-001",
+          "value": {
+            "gs": "gs://taiwan-talk.firebasestorage.app/audio/hakka/hailu/intermediate/words/海陸-中級-詞彙-01-001.mp3",
+            "url": "https://firebasestorage.googleapis.com/v0/b/taiwan-talk.firebasestorage.app/o/audio%2Fhakka%2Fhailu%2Fintermediate%2Fwords%2F%E6%B5%B7%E9%99%B8-%E4%B8%AD%E7%B4%9A-%E8%A9%9E%E5%BD%99-01-001.mp3?alt=media&token=33b5b1fb-e771-4cad-bf59-42f362005633",
+            "filename": "海陸-中級-詞彙-01-001.mp3"
+          }
+        },
+        {
+          "key": "海陸-中級-詞彙-01-002",
+          "value": {
+            "gs": "gs://taiwan-talk.firebasestorage.app/audio/hakka/hailu/intermediate/words/海陸-中級-詞彙-01-002.mp3",
+            "url": "https://firebasestorage.googleapis.com/v0/b/taiwan-talk.firebasestorage.app/o/audio%2Fhakka%2Fhailu%2Fintermediate%2Fwords%2F%E6%B5%B7%E9%99%B8-%E4%B8%AD%E7%B4%9A-%E8%A9%9E%E5%BD%99-01-002.mp3?alt=media&token=29ae73f7-0a23-4ad3-b6dd-fd66f26f2ed0",
+            "filename": "海陸-中級-詞彙-01-002.mp3"
+          }
+        },
+        {
+          "key": "海陸-中級-詞彙-01-003",
+          "value": {
+            "gs": "gs://taiwan-talk.firebasestorage.app/audio/hakka/hailu/intermediate/words/海陸-中級-詞彙-01-003.mp3",
+            "url": "https://firebasestorage.googleapis.com/v0/b/taiwan-talk.firebasestorage.app/o/audio%2Fhakka%2Fhailu%2Fintermediate%2Fwords%2F%E6%B5%B7%E9%99%B8-%E4%B8%AD%E7%B4%9A-%E8%A9%9E%E5%BD%99-01-003.mp3?alt=media&token=beccc1d4-9852-4bfc-9160-03f6615cb48a",
+            "filename": "海陸-中級-詞彙-01-003.mp3"
+          }
+        },
+        {
+          "key": "海陸-中級-詞彙-01-004",
+          "value": {
+            "gs": "gs://taiwan-talk.firebasestorage.app/audio/hakka/hailu/intermediate/words/海陸-中級-詞彙-01-004.mp3",
+            "url": "https://firebasestorage.googleapis.com/v0/b/taiwan-talk.firebasestorage.app/o/audio%2Fhakka%2Fhailu%2Fintermediate%2Fwords%2F%E6%B5%B7%E9%99%B8-%E4%B8%AD%E7%B4%9A-%E8%A9%9E%E5%BD%99-01-004.mp3?alt=media&token=c8675a3d-1b1c-4c6e-bc40-b62d28ab2b53",
+            "filename": "海陸-中級-詞彙-01-004.mp3"
+          }
+        },
+        {
+          "key": "海陸-中級-詞彙-01-005",
+          "value": {
+            "gs": "gs://taiwan-talk.firebasestorage.app/audio/hakka/hailu/intermediate/words/海陸-中級-詞彙-01-005.mp3",
+            "url": "https://firebasestorage.googleapis.com/v0/b/taiwan-talk.firebasestorage.app/o/audio%2Fhakka%2Fhailu%2Fintermediate%2Fwords%2F%E6%B5%B7%E9%99%B8-%E4%B8%AD%E7%B4%9A-%E8%A9%9E%E5%BD%99-01-005.mp3?alt=media&token=69838f29-61a2-4237-a2f1-5fec2f78093f",
+            "filename": "海陸-中級-詞彙-01-005.mp3"
+          }
+        }
+      ]
+    },
+    "hailu/intermediate/profile.json": {
+      "type": "dict",
+      "total_keys": 15,
+      "preview": [
+        {
+          "key": "schema_version",
+          "value": 1
+        },
+        {
+          "key": "dialect",
+          "value": "hailu"
+        },
+        {
+          "key": "dialect_name",
+          "value": "海陸腔"
+        },
+        {
+          "key": "level",
+          "value": "intermediate"
+        },
+        {
+          "key": "level_name",
+          "value": "中級"
+        }
+      ]
+    },
+    "hailu/intermediate/lesson_map.json": {
+      "type": "dict",
+      "total_keys": 18,
+      "preview": [
+        {
+          "key": "1人體與醫療",
+          "value": 37
+        },
+        {
+          "key": "2心理活動與感覺",
+          "value": 38
+        },
+        {
+          "key": "3代詞",
+          "value": 39
+        },
+        {
+          "key": "4外在活動與動作",
+          "value": 40
+        },
+        {
+          "key": "5生物",
+          "value": 41
+        }
+      ]
+    },
+    "hailu/elementary/sentence_audio_manifest.json": {
+      "type": "dict",
+      "total_keys": 1018,
+      "preview": [
+        {
+          "key": "海陸-初級-例句-01-001",
+          "value": {
+            "gs": "gs://taiwan-talk.firebasestorage.app/audio/hakka/hailu/elementary/sentences/海陸-初級-例句-01-001.mp3",
+            "url": "https://firebasestorage.googleapis.com/v0/b/taiwan-talk.firebasestorage.app/o/audio%2Fhakka%2Fhailu%2Felementary%2Fsentences%2F%E6%B5%B7%E9%99%B8-%E5%88%9D%E7%B4%9A-%E4%BE%8B%E5%8F%A5-01-001.mp3?alt=media&token=d7f99631-54f8-4beb-a086-6db3e88ba8ed",
+            "filename": "海陸-初級-例句-01-001.mp3"
+          }
+        },
+        {
+          "key": "海陸-初級-例句-01-002-01",
+          "value": {
+            "gs": "gs://taiwan-talk.firebasestorage.app/audio/hakka/hailu/elementary/sentences/海陸-初級-例句-01-002-01.mp3",
+            "url": "https://firebasestorage.googleapis.com/v0/b/taiwan-talk.firebasestorage.app/o/audio%2Fhakka%2Fhailu%2Felementary%2Fsentences%2F%E6%B5%B7%E9%99%B8-%E5%88%9D%E7%B4%9A-%E4%BE%8B%E5%8F%A5-01-002-01.mp3?alt=media&token=c4832f8e-633a-4b43-9ee0-a53a0065212d",
+            "filename": "海陸-初級-例句-01-002-01.mp3"
+          }
+        },
+        {
+          "key": "海陸-初級-例句-01-002-02",
+          "value": {
+            "gs": "gs://taiwan-talk.firebasestorage.app/audio/hakka/hailu/elementary/sentences/海陸-初級-例句-01-002-02.mp3",
+            "url": "https://firebasestorage.googleapis.com/v0/b/taiwan-talk.firebasestorage.app/o/audio%2Fhakka%2Fhailu%2Felementary%2Fsentences%2F%E6%B5%B7%E9%99%B8-%E5%88%9D%E7%B4%9A-%E4%BE%8B%E5%8F%A5-01-002-02.mp3?alt=media&token=e0837f3a-fcc7-4546-bc95-de0322e1ed88",
+            "filename": "海陸-初級-例句-01-002-02.mp3"
+          }
+        },
+        {
+          "key": "海陸-初級-例句-01-003",
+          "value": {
+            "gs": "gs://taiwan-talk.firebasestorage.app/audio/hakka/hailu/elementary/sentences/海陸-初級-例句-01-003.mp3",
+            "url": "https://firebasestorage.googleapis.com/v0/b/taiwan-talk.firebasestorage.app/o/audio%2Fhakka%2Fhailu%2Felementary%2Fsentences%2F%E6%B5%B7%E9%99%B8-%E5%88%9D%E7%B4%9A-%E4%BE%8B%E5%8F%A5-01-003.mp3?alt=media&token=19fba3cd-359a-4543-b9ff-07b1509a54aa",
+            "filename": "海陸-初級-例句-01-003.mp3"
+          }
+        },
+        {
+          "key": "海陸-初級-例句-01-004",
+          "value": {
+            "gs": "gs://taiwan-talk.firebasestorage.app/audio/hakka/hailu/elementary/sentences/海陸-初級-例句-01-004.mp3",
+            "url": "https://firebasestorage.googleapis.com/v0/b/taiwan-talk.firebasestorage.app/o/audio%2Fhakka%2Fhailu%2Felementary%2Fsentences%2F%E6%B5%B7%E9%99%B8-%E5%88%9D%E7%B4%9A-%E4%BE%8B%E5%8F%A5-01-004.mp3?alt=media&token=82bb6ef8-d299-4a45-94d1-5a39879ecb5e",
+            "filename": "海陸-初級-例句-01-004.mp3"
+          }
+        }
+      ]
+    },
+    "hailu/elementary/words_audio_manifest.json": {
+      "type": "dict",
+      "total_keys": 840,
+      "preview": [
+        {
+          "key": "海陸-初級-詞彙-01-001",
+          "value": {
+            "gs": "gs://taiwan-talk.firebasestorage.app/audio/hakka/hailu/elementary/words/海陸-初級-詞彙-01-001.mp3",
+            "url": "https://firebasestorage.googleapis.com/v0/b/taiwan-talk.firebasestorage.app/o/audio%2Fhakka%2Fhailu%2Felementary%2Fwords%2F%E6%B5%B7%E9%99%B8-%E5%88%9D%E7%B4%9A-%E8%A9%9E%E5%BD%99-01-001.mp3?alt=media&token=1ae22e6d-5f2a-47ae-beea-161d10d77c11",
+            "filename": "海陸-初級-詞彙-01-001.mp3"
+          }
+        },
+        {
+          "key": "海陸-初級-詞彙-01-002",
+          "value": {
+            "gs": "gs://taiwan-talk.firebasestorage.app/audio/hakka/hailu/elementary/words/海陸-初級-詞彙-01-002.mp3",
+            "url": "https://firebasestorage.googleapis.com/v0/b/taiwan-talk.firebasestorage.app/o/audio%2Fhakka%2Fhailu%2Felementary%2Fwords%2F%E6%B5%B7%E9%99%B8-%E5%88%9D%E7%B4%9A-%E8%A9%9E%E5%BD%99-01-002.mp3?alt=media&token=6d249917-a231-4d91-b695-362e4440ef60",
+            "filename": "海陸-初級-詞彙-01-002.mp3"
+          }
+        },
+        {
+          "key": "海陸-初級-詞彙-01-003",
+          "value": {
+            "gs": "gs://taiwan-talk.firebasestorage.app/audio/hakka/hailu/elementary/words/海陸-初級-詞彙-01-003.mp3",
+            "url": "https://firebasestorage.googleapis.com/v0/b/taiwan-talk.firebasestorage.app/o/audio%2Fhakka%2Fhailu%2Felementary%2Fwords%2F%E6%B5%B7%E9%99%B8-%E5%88%9D%E7%B4%9A-%E8%A9%9E%E5%BD%99-01-003.mp3?alt=media&token=0d1ffbe5-6e5b-4c39-baf8-7d96bdcb2236",
+            "filename": "海陸-初級-詞彙-01-003.mp3"
+          }
+        },
+        {
+          "key": "海陸-初級-詞彙-01-004",
+          "value": {
+            "gs": "gs://taiwan-talk.firebasestorage.app/audio/hakka/hailu/elementary/words/海陸-初級-詞彙-01-004.mp3",
+            "url": "https://firebasestorage.googleapis.com/v0/b/taiwan-talk.firebasestorage.app/o/audio%2Fhakka%2Fhailu%2Felementary%2Fwords%2F%E6%B5%B7%E9%99%B8-%E5%88%9D%E7%B4%9A-%E8%A9%9E%E5%BD%99-01-004.mp3?alt=media&token=596aec4c-347c-4a58-a177-3192653165d8",
+            "filename": "海陸-初級-詞彙-01-004.mp3"
+          }
+        },
+        {
+          "key": "海陸-初級-詞彙-01-005",
+          "value": {
+            "gs": "gs://taiwan-talk.firebasestorage.app/audio/hakka/hailu/elementary/words/海陸-初級-詞彙-01-005.mp3",
+            "url": "https://firebasestorage.googleapis.com/v0/b/taiwan-talk.firebasestorage.app/o/audio%2Fhakka%2Fhailu%2Felementary%2Fwords%2F%E6%B5%B7%E9%99%B8-%E5%88%9D%E7%B4%9A-%E8%A9%9E%E5%BD%99-01-005.mp3?alt=media&token=bfc9b14c-a361-42ca-a424-6e3550b06cf4",
+            "filename": "海陸-初級-詞彙-01-005.mp3"
+          }
+        }
+      ]
+    },
+    "hailu/elementary/profile.json": {
+      "type": "dict",
+      "total_keys": 15,
+      "preview": [
+        {
+          "key": "schema_version",
+          "value": 1
+        },
+        {
+          "key": "dialect",
+          "value": "hailu"
+        },
+        {
+          "key": "dialect_name",
+          "value": "海陸腔"
+        },
+        {
+          "key": "level",
+          "value": "elementary"
+        },
+        {
+          "key": "level_name",
+          "value": "初級"
+        }
+      ]
+    },
+    "hailu/elementary/lesson_map.json": {
+      "type": "dict",
+      "total_keys": 18,
+      "preview": [
+        {
+          "key": "1人體與醫療",
+          "value": 19
+        },
+        {
+          "key": "2心理活動與感覺",
+          "value": 20
+        },
+        {
+          "key": "3外在活動與動作",
+          "value": 21
+        },
+        {
+          "key": "4事物狀態與變化",
+          "value": 22
+        },
+        {
+          "key": "5抽象概念與形容",
+          "value": 23
+        }
+      ]
+    },
+    "sixian/basic/sentence_audio_manifest.json": {
+      "type": "dict",
+      "total_keys": 554,
+      "preview": [
+        {
+          "key": "四縣-基礎級-例句-01-001",
+          "value": {
+            "gs": "gs://taiwan-talk.firebasestorage.app/audio/hakka/sixian/basic/sentences/四縣-基礎級-例句-01-001.mp3",
+            "url": "https://firebasestorage.googleapis.com/v0/b/taiwan-talk.firebasestorage.app/o/audio%2Fhakka%2Fsixian%2Fbasic%2Fsentences%2F%E5%9B%9B%E7%B8%A3-%E5%9F%BA%E7%A4%8E%E7%B4%9A-%E4%BE%8B%E5%8F%A5-01-001.mp3?alt=media&token=27817ed3-b94c-42f2-bf61-7e48f3ab49e2",
+            "filename": "四縣-基礎級-例句-01-001.mp3"
+          }
+        },
+        {
+          "key": "四縣-基礎級-例句-01-002",
+          "value": {
+            "gs": "gs://taiwan-talk.firebasestorage.app/audio/hakka/sixian/basic/sentences/四縣-基礎級-例句-01-002.mp3",
+            "url": "https://firebasestorage.googleapis.com/v0/b/taiwan-talk.firebasestorage.app/o/audio%2Fhakka%2Fsixian%2Fbasic%2Fsentences%2F%E5%9B%9B%E7%B8%A3-%E5%9F%BA%E7%A4%8E%E7%B4%9A-%E4%BE%8B%E5%8F%A5-01-002.mp3?alt=media&token=c041a8b4-2af5-40ee-96f2-09a6a48adf10",
+            "filename": "四縣-基礎級-例句-01-002.mp3"
+          }
+        },
+        {
+          "key": "四縣-基礎級-例句-01-003",
+          "value": {
+            "gs": "gs://taiwan-talk.firebasestorage.app/audio/hakka/sixian/basic/sentences/四縣-基礎級-例句-01-003.mp3",
+            "url": "https://firebasestorage.googleapis.com/v0/b/taiwan-talk.firebasestorage.app/o/audio%2Fhakka%2Fsixian%2Fbasic%2Fsentences%2F%E5%9B%9B%E7%B8%A3-%E5%9F%BA%E7%A4%8E%E7%B4%9A-%E4%BE%8B%E5%8F%A5-01-003.mp3?alt=media&token=0e25e582-fe96-49ba-b50a-6821b574cc00",
+            "filename": "四縣-基礎級-例句-01-003.mp3"
+          }
+        },
+        {
+          "key": "四縣-基礎級-例句-01-004-01",
+          "value": {
+            "gs": "gs://taiwan-talk.firebasestorage.app/audio/hakka/sixian/basic/sentences/四縣-基礎級-例句-01-004-01.mp3",
+            "url": "https://firebasestorage.googleapis.com/v0/b/taiwan-talk.firebasestorage.app/o/audio%2Fhakka%2Fsixian%2Fbasic%2Fsentences%2F%E5%9B%9B%E7%B8%A3-%E5%9F%BA%E7%A4%8E%E7%B4%9A-%E4%BE%8B%E5%8F%A5-01-004-01.mp3?alt=media&token=7531d356-7c1f-43f5-8b68-d5a47bd28ef7",
+            "filename": "四縣-基礎級-例句-01-004-01.mp3"
+          }
+        },
+        {
+          "key": "四縣-基礎級-例句-01-004-02",
+          "value": {
+            "gs": "gs://taiwan-talk.firebasestorage.app/audio/hakka/sixian/basic/sentences/四縣-基礎級-例句-01-004-02.mp3",
+            "url": "https://firebasestorage.googleapis.com/v0/b/taiwan-talk.firebasestorage.app/o/audio%2Fhakka%2Fsixian%2Fbasic%2Fsentences%2F%E5%9B%9B%E7%B8%A3-%E5%9F%BA%E7%A4%8E%E7%B4%9A-%E4%BE%8B%E5%8F%A5-01-004-02.mp3?alt=media&token=93385d14-a9d6-4ba1-a83d-23090a0905f0",
+            "filename": "四縣-基礎級-例句-01-004-02.mp3"
+          }
+        }
+      ]
+    },
+    "sixian/basic/words_audio_manifest.json": {
+      "type": "dict",
+      "total_keys": 483,
+      "preview": [
+        {
+          "key": "四縣-基礎級-詞彙-01-001",
+          "value": {
+            "gs": "gs://taiwan-talk.firebasestorage.app/audio/hakka/sixian/basic/words/四縣-基礎級-詞彙-01-001.mp3",
+            "url": "https://firebasestorage.googleapis.com/v0/b/taiwan-talk.firebasestorage.app/o/audio%2Fhakka%2Fsixian%2Fbasic%2Fwords%2F%E5%9B%9B%E7%B8%A3-%E5%9F%BA%E7%A4%8E%E7%B4%9A-%E8%A9%9E%E5%BD%99-01-001.mp3?alt=media&token=b700eb89-baec-401c-bb73-30f24d2b34b8",
+            "filename": "四縣-基礎級-詞彙-01-001.mp3"
+          }
+        },
+        {
+          "key": "四縣-基礎級-詞彙-01-002",
+          "value": {
+            "gs": "gs://taiwan-talk.firebasestorage.app/audio/hakka/sixian/basic/words/四縣-基礎級-詞彙-01-002.mp3",
+            "url": "https://firebasestorage.googleapis.com/v0/b/taiwan-talk.firebasestorage.app/o/audio%2Fhakka%2Fsixian%2Fbasic%2Fwords%2F%E5%9B%9B%E7%B8%A3-%E5%9F%BA%E7%A4%8E%E7%B4%9A-%E8%A9%9E%E5%BD%99-01-002.mp3?alt=media&token=30704a9a-d800-47f0-bf63-84cebbcb7e55",
+            "filename": "四縣-基礎級-詞彙-01-002.mp3"
+          }
+        },
+        {
+          "key": "四縣-基礎級-詞彙-01-003",
+          "value": {
+            "gs": "gs://taiwan-talk.firebasestorage.app/audio/hakka/sixian/basic/words/四縣-基礎級-詞彙-01-003.mp3",
+            "url": "https://firebasestorage.googleapis.com/v0/b/taiwan-talk.firebasestorage.app/o/audio%2Fhakka%2Fsixian%2Fbasic%2Fwords%2F%E5%9B%9B%E7%B8%A3-%E5%9F%BA%E7%A4%8E%E7%B4%9A-%E8%A9%9E%E5%BD%99-01-003.mp3?alt=media&token=b3634517-c892-4541-8a5b-65d0a8169fbe",
+            "filename": "四縣-基礎級-詞彙-01-003.mp3"
+          }
+        },
+        {
+          "key": "四縣-基礎級-詞彙-01-004",
+          "value": {
+            "gs": "gs://taiwan-talk.firebasestorage.app/audio/hakka/sixian/basic/words/四縣-基礎級-詞彙-01-004.mp3",
+            "url": "https://firebasestorage.googleapis.com/v0/b/taiwan-talk.firebasestorage.app/o/audio%2Fhakka%2Fsixian%2Fbasic%2Fwords%2F%E5%9B%9B%E7%B8%A3-%E5%9F%BA%E7%A4%8E%E7%B4%9A-%E8%A9%9E%E5%BD%99-01-004.mp3?alt=media&token=c996705f-2bdf-432f-861d-136456ad619d",
+            "filename": "四縣-基礎級-詞彙-01-004.mp3"
+          }
+        },
+        {
+          "key": "四縣-基礎級-詞彙-01-005",
+          "value": {
+            "gs": "gs://taiwan-talk.firebasestorage.app/audio/hakka/sixian/basic/words/四縣-基礎級-詞彙-01-005.mp3",
+            "url": "https://firebasestorage.googleapis.com/v0/b/taiwan-talk.firebasestorage.app/o/audio%2Fhakka%2Fsixian%2Fbasic%2Fwords%2F%E5%9B%9B%E7%B8%A3-%E5%9F%BA%E7%A4%8E%E7%B4%9A-%E8%A9%9E%E5%BD%99-01-005.mp3?alt=media&token=2fe26bda-c243-4c5e-bbfb-8d4bf5d69dc4",
+            "filename": "四縣-基礎級-詞彙-01-005.mp3"
+          }
+        }
+      ]
+    },
+    "sixian/basic/profile.json": {
+      "type": "dict",
+      "total_keys": 15,
+      "preview": [
+        {
+          "key": "schema_version",
+          "value": 1
+        },
+        {
+          "key": "dialect",
+          "value": "sixian"
+        },
+        {
+          "key": "dialect_name",
+          "value": "四縣腔"
+        },
+        {
+          "key": "level",
+          "value": "basic"
+        },
+        {
+          "key": "level_name",
+          "value": "基礎級"
+        }
+      ]
+    },
+    "sixian/basic/lesson_map.json": {
+      "type": "dict",
+      "total_keys": 17,
+      "preview": [
+        {
+          "key": "1人體與醫療",
+          "value": 1
+        },
+        {
+          "key": "2心理活動與感覺",
+          "value": 2
+        },
+        {
+          "key": "3外在活動與動作",
+          "value": 3
+        },
+        {
+          "key": "4事物狀態與變化",
+          "value": 4
+        },
+        {
+          "key": "5抽象概念與形容",
+          "value": 5
+        }
+      ]
+    },
+    "sixian/intermediate/sentence_audio_manifest.json": {
+      "type": "dict",
+      "total_keys": 1907,
+      "preview": [
+        {
+          "key": "四縣-中級-例句-01-001",
+          "value": {
+            "gs": "gs://taiwan-talk.firebasestorage.app/audio/hakka/sixian/intermediate/sentences/四縣-中級-例句-01-001.mp3",
+            "url": "https://firebasestorage.googleapis.com/v0/b/taiwan-talk.firebasestorage.app/o/audio%2Fhakka%2Fsixian%2Fintermediate%2Fsentences%2F%E5%9B%9B%E7%B8%A3-%E4%B8%AD%E7%B4%9A-%E4%BE%8B%E5%8F%A5-01-001.mp3?alt=media&token=0b65aa43-d617-4071-abe6-d75b9569d831",
+            "filename": "四縣-中級-例句-01-001.mp3"
+          }
+        },
+        {
+          "key": "四縣-中級-例句-01-002",
+          "value": {
+            "gs": "gs://taiwan-talk.firebasestorage.app/audio/hakka/sixian/intermediate/sentences/四縣-中級-例句-01-002.mp3",
+            "url": "https://firebasestorage.googleapis.com/v0/b/taiwan-talk.firebasestorage.app/o/audio%2Fhakka%2Fsixian%2Fintermediate%2Fsentences%2F%E5%9B%9B%E7%B8%A3-%E4%B8%AD%E7%B4%9A-%E4%BE%8B%E5%8F%A5-01-002.mp3?alt=media&token=b6bfd60f-ec6f-42e3-8479-3341b75e0322",
+            "filename": "四縣-中級-例句-01-002.mp3"
+          }
+        },
+        {
+          "key": "四縣-中級-例句-01-003",
+          "value": {
+            "gs": "gs://taiwan-talk.firebasestorage.app/audio/hakka/sixian/intermediate/sentences/四縣-中級-例句-01-003.mp3",
+            "url": "https://firebasestorage.googleapis.com/v0/b/taiwan-talk.firebasestorage.app/o/audio%2Fhakka%2Fsixian%2Fintermediate%2Fsentences%2F%E5%9B%9B%E7%B8%A3-%E4%B8%AD%E7%B4%9A-%E4%BE%8B%E5%8F%A5-01-003.mp3?alt=media&token=4f35162d-5d44-4ed5-a944-9466a675b7a3",
+            "filename": "四縣-中級-例句-01-003.mp3"
+          }
+        },
+        {
+          "key": "四縣-中級-例句-01-004-01",
+          "value": {
+            "gs": "gs://taiwan-talk.firebasestorage.app/audio/hakka/sixian/intermediate/sentences/四縣-中級-例句-01-004-01.mp3",
+            "url": "https://firebasestorage.googleapis.com/v0/b/taiwan-talk.firebasestorage.app/o/audio%2Fhakka%2Fsixian%2Fintermediate%2Fsentences%2F%E5%9B%9B%E7%B8%A3-%E4%B8%AD%E7%B4%9A-%E4%BE%8B%E5%8F%A5-01-004-01.mp3?alt=media&token=529628da-f56e-4777-b9af-5f067ad7c9aa",
+            "filename": "四縣-中級-例句-01-004-01.mp3"
+          }
+        },
+        {
+          "key": "四縣-中級-例句-01-004-02",
+          "value": {
+            "gs": "gs://taiwan-talk.firebasestorage.app/audio/hakka/sixian/intermediate/sentences/四縣-中級-例句-01-004-02.mp3",
+            "url": "https://firebasestorage.googleapis.com/v0/b/taiwan-talk.firebasestorage.app/o/audio%2Fhakka%2Fsixian%2Fintermediate%2Fsentences%2F%E5%9B%9B%E7%B8%A3-%E4%B8%AD%E7%B4%9A-%E4%BE%8B%E5%8F%A5-01-004-02.mp3?alt=media&token=09bab27b-acd9-486e-92b9-3cd5b1e8ae2c",
+            "filename": "四縣-中級-例句-01-004-02.mp3"
+          }
+        }
+      ]
+    },
+    "sixian/intermediate/words_audio_manifest.json": {
+      "type": "dict",
+      "total_keys": 1700,
+      "preview": [
+        {
+          "key": "四縣-中級-詞彙-01-001",
+          "value": {
+            "gs": "gs://taiwan-talk.firebasestorage.app/audio/hakka/sixian/intermediate/words/四縣-中級-詞彙-01-001.mp3",
+            "url": "https://firebasestorage.googleapis.com/v0/b/taiwan-talk.firebasestorage.app/o/audio%2Fhakka%2Fsixian%2Fintermediate%2Fwords%2F%E5%9B%9B%E7%B8%A3-%E4%B8%AD%E7%B4%9A-%E8%A9%9E%E5%BD%99-01-001.mp3?alt=media&token=bdfd547a-d597-49dd-bf03-7912aa1246e1",
+            "filename": "四縣-中級-詞彙-01-001.mp3"
+          }
+        },
+        {
+          "key": "四縣-中級-詞彙-01-002",
+          "value": {
+            "gs": "gs://taiwan-talk.firebasestorage.app/audio/hakka/sixian/intermediate/words/四縣-中級-詞彙-01-002.mp3",
+            "url": "https://firebasestorage.googleapis.com/v0/b/taiwan-talk.firebasestorage.app/o/audio%2Fhakka%2Fsixian%2Fintermediate%2Fwords%2F%E5%9B%9B%E7%B8%A3-%E4%B8%AD%E7%B4%9A-%E8%A9%9E%E5%BD%99-01-002.mp3?alt=media&token=b39ef6e3-daa9-4be6-b235-45edd2616ac8",
+            "filename": "四縣-中級-詞彙-01-002.mp3"
+          }
+        },
+        {
+          "key": "四縣-中級-詞彙-01-003",
+          "value": {
+            "gs": "gs://taiwan-talk.firebasestorage.app/audio/hakka/sixian/intermediate/words/四縣-中級-詞彙-01-003.mp3",
+            "url": "https://firebasestorage.googleapis.com/v0/b/taiwan-talk.firebasestorage.app/o/audio%2Fhakka%2Fsixian%2Fintermediate%2Fwords%2F%E5%9B%9B%E7%B8%A3-%E4%B8%AD%E7%B4%9A-%E8%A9%9E%E5%BD%99-01-003.mp3?alt=media&token=d0370eb2-8cd9-4bf5-abaf-4259b15817b9",
+            "filename": "四縣-中級-詞彙-01-003.mp3"
+          }
+        },
+        {
+          "key": "四縣-中級-詞彙-01-004",
+          "value": {
+            "gs": "gs://taiwan-talk.firebasestorage.app/audio/hakka/sixian/intermediate/words/四縣-中級-詞彙-01-004.mp3",
+            "url": "https://firebasestorage.googleapis.com/v0/b/taiwan-talk.firebasestorage.app/o/audio%2Fhakka%2Fsixian%2Fintermediate%2Fwords%2F%E5%9B%9B%E7%B8%A3-%E4%B8%AD%E7%B4%9A-%E8%A9%9E%E5%BD%99-01-004.mp3?alt=media&token=55c9352c-464d-4422-b804-062f76bc6880",
+            "filename": "四縣-中級-詞彙-01-004.mp3"
+          }
+        },
+        {
+          "key": "四縣-中級-詞彙-01-005",
+          "value": {
+            "gs": "gs://taiwan-talk.firebasestorage.app/audio/hakka/sixian/intermediate/words/四縣-中級-詞彙-01-005.mp3",
+            "url": "https://firebasestorage.googleapis.com/v0/b/taiwan-talk.firebasestorage.app/o/audio%2Fhakka%2Fsixian%2Fintermediate%2Fwords%2F%E5%9B%9B%E7%B8%A3-%E4%B8%AD%E7%B4%9A-%E8%A9%9E%E5%BD%99-01-005.mp3?alt=media&token=ddf41ccb-eec5-4706-bc50-654b435b1693",
+            "filename": "四縣-中級-詞彙-01-005.mp3"
+          }
+        }
+      ]
+    },
+    "sixian/intermediate/profile.json": {
+      "type": "dict",
+      "total_keys": 15,
+      "preview": [
+        {
+          "key": "schema_version",
+          "value": 1
+        },
+        {
+          "key": "dialect",
+          "value": "sixian"
+        },
+        {
+          "key": "dialect_name",
+          "value": "四縣腔"
+        },
+        {
+          "key": "level",
+          "value": "intermediate"
+        },
+        {
+          "key": "level_name",
+          "value": "中級"
+        }
+      ]
+    },
+    "sixian/intermediate/lesson_map.json": {
+      "type": "dict",
+      "total_keys": 18,
+      "preview": [
+        {
+          "key": "1人體與醫療",
+          "value": 37
+        },
+        {
+          "key": "2心理活動與感覺",
+          "value": 38
+        },
+        {
+          "key": "3代詞",
+          "value": 39
+        },
+        {
+          "key": "4外在活動與動作",
+          "value": 40
+        },
+        {
+          "key": "5生物",
+          "value": 41
+        }
+      ]
+    },
+    "sixian/elementary/sentence_audio_manifest.json": {
+      "type": "dict",
+      "total_keys": 1016,
+      "preview": [
+        {
+          "key": "四縣-初級-例句-01-001",
+          "value": {
+            "gs": "gs://taiwan-talk.firebasestorage.app/audio/hakka/sixian/elementary/sentences/四縣-初級-例句-01-001.mp3",
+            "url": "https://firebasestorage.googleapis.com/v0/b/taiwan-talk.firebasestorage.app/o/audio%2Fhakka%2Fsixian%2Felementary%2Fsentences%2F%E5%9B%9B%E7%B8%A3-%E5%88%9D%E7%B4%9A-%E4%BE%8B%E5%8F%A5-01-001.mp3?alt=media&token=fa104b38-c756-4274-9d16-b7fe9ce3b638",
+            "filename": "四縣-初級-例句-01-001.mp3"
+          }
+        },
+        {
+          "key": "四縣-初級-例句-01-002-01",
+          "value": {
+            "gs": "gs://taiwan-talk.firebasestorage.app/audio/hakka/sixian/elementary/sentences/四縣-初級-例句-01-002-01.mp3",
+            "url": "https://firebasestorage.googleapis.com/v0/b/taiwan-talk.firebasestorage.app/o/audio%2Fhakka%2Fsixian%2Felementary%2Fsentences%2F%E5%9B%9B%E7%B8%A3-%E5%88%9D%E7%B4%9A-%E4%BE%8B%E5%8F%A5-01-002-01.mp3?alt=media&token=b1287175-178b-45a3-b431-4717b93ec868",
+            "filename": "四縣-初級-例句-01-002-01.mp3"
+          }
+        },
+        {
+          "key": "四縣-初級-例句-01-002-02",
+          "value": {
+            "gs": "gs://taiwan-talk.firebasestorage.app/audio/hakka/sixian/elementary/sentences/四縣-初級-例句-01-002-02.mp3",
+            "url": "https://firebasestorage.googleapis.com/v0/b/taiwan-talk.firebasestorage.app/o/audio%2Fhakka%2Fsixian%2Felementary%2Fsentences%2F%E5%9B%9B%E7%B8%A3-%E5%88%9D%E7%B4%9A-%E4%BE%8B%E5%8F%A5-01-002-02.mp3?alt=media&token=8306ec35-55d1-4c29-b5d2-a2e4b24891a5",
+            "filename": "四縣-初級-例句-01-002-02.mp3"
+          }
+        },
+        {
+          "key": "四縣-初級-例句-01-003",
+          "value": {
+            "gs": "gs://taiwan-talk.firebasestorage.app/audio/hakka/sixian/elementary/sentences/四縣-初級-例句-01-003.mp3",
+            "url": "https://firebasestorage.googleapis.com/v0/b/taiwan-talk.firebasestorage.app/o/audio%2Fhakka%2Fsixian%2Felementary%2Fsentences%2F%E5%9B%9B%E7%B8%A3-%E5%88%9D%E7%B4%9A-%E4%BE%8B%E5%8F%A5-01-003.mp3?alt=media&token=20c50b8d-f6fb-492b-bdad-0649e21c8e74",
+            "filename": "四縣-初級-例句-01-003.mp3"
+          }
+        },
+        {
+          "key": "四縣-初級-例句-01-004",
+          "value": {
+            "gs": "gs://taiwan-talk.firebasestorage.app/audio/hakka/sixian/elementary/sentences/四縣-初級-例句-01-004.mp3",
+            "url": "https://firebasestorage.googleapis.com/v0/b/taiwan-talk.firebasestorage.app/o/audio%2Fhakka%2Fsixian%2Felementary%2Fsentences%2F%E5%9B%9B%E7%B8%A3-%E5%88%9D%E7%B4%9A-%E4%BE%8B%E5%8F%A5-01-004.mp3?alt=media&token=7d7aa734-b287-476d-a30d-b4905dc424ba",
+            "filename": "四縣-初級-例句-01-004.mp3"
+          }
+        }
+      ]
+    },
+    "sixian/elementary/words_audio_manifest.json": {
+      "type": "dict",
+      "total_keys": 840,
+      "preview": [
+        {
+          "key": "四縣-初級-詞彙-01-001",
+          "value": {
+            "gs": "gs://taiwan-talk.firebasestorage.app/audio/hakka/sixian/elementary/words/四縣-初級-詞彙-01-001.mp3",
+            "url": "https://firebasestorage.googleapis.com/v0/b/taiwan-talk.firebasestorage.app/o/audio%2Fhakka%2Fsixian%2Felementary%2Fwords%2F%E5%9B%9B%E7%B8%A3-%E5%88%9D%E7%B4%9A-%E8%A9%9E%E5%BD%99-01-001.mp3?alt=media&token=9f40bed9-270e-4f24-826c-043dcd6c34eb",
+            "filename": "四縣-初級-詞彙-01-001.mp3"
+          }
+        },
+        {
+          "key": "四縣-初級-詞彙-01-002",
+          "value": {
+            "gs": "gs://taiwan-talk.firebasestorage.app/audio/hakka/sixian/elementary/words/四縣-初級-詞彙-01-002.mp3",
+            "url": "https://firebasestorage.googleapis.com/v0/b/taiwan-talk.firebasestorage.app/o/audio%2Fhakka%2Fsixian%2Felementary%2Fwords%2F%E5%9B%9B%E7%B8%A3-%E5%88%9D%E7%B4%9A-%E8%A9%9E%E5%BD%99-01-002.mp3?alt=media&token=582876dc-0dc9-42ec-9add-fc6a5a08b5c4",
+            "filename": "四縣-初級-詞彙-01-002.mp3"
+          }
+        },
+        {
+          "key": "四縣-初級-詞彙-01-003",
+          "value": {
+            "gs": "gs://taiwan-talk.firebasestorage.app/audio/hakka/sixian/elementary/words/四縣-初級-詞彙-01-003.mp3",
+            "url": "https://firebasestorage.googleapis.com/v0/b/taiwan-talk.firebasestorage.app/o/audio%2Fhakka%2Fsixian%2Felementary%2Fwords%2F%E5%9B%9B%E7%B8%A3-%E5%88%9D%E7%B4%9A-%E8%A9%9E%E5%BD%99-01-003.mp3?alt=media&token=93b84b9a-93b9-4bad-8791-f6c87524362f",
+            "filename": "四縣-初級-詞彙-01-003.mp3"
+          }
+        },
+        {
+          "key": "四縣-初級-詞彙-01-004",
+          "value": {
+            "gs": "gs://taiwan-talk.firebasestorage.app/audio/hakka/sixian/elementary/words/四縣-初級-詞彙-01-004.mp3",
+            "url": "https://firebasestorage.googleapis.com/v0/b/taiwan-talk.firebasestorage.app/o/audio%2Fhakka%2Fsixian%2Felementary%2Fwords%2F%E5%9B%9B%E7%B8%A3-%E5%88%9D%E7%B4%9A-%E8%A9%9E%E5%BD%99-01-004.mp3?alt=media&token=5ca0a2ee-1f39-4e0f-a79b-dca023d663fa",
+            "filename": "四縣-初級-詞彙-01-004.mp3"
+          }
+        },
+        {
+          "key": "四縣-初級-詞彙-01-005",
+          "value": {
+            "gs": "gs://taiwan-talk.firebasestorage.app/audio/hakka/sixian/elementary/words/四縣-初級-詞彙-01-005.mp3",
+            "url": "https://firebasestorage.googleapis.com/v0/b/taiwan-talk.firebasestorage.app/o/audio%2Fhakka%2Fsixian%2Felementary%2Fwords%2F%E5%9B%9B%E7%B8%A3-%E5%88%9D%E7%B4%9A-%E8%A9%9E%E5%BD%99-01-005.mp3?alt=media&token=49452708-380c-4ef6-bd4f-60a23e3600c4",
+            "filename": "四縣-初級-詞彙-01-005.mp3"
+          }
+        }
+      ]
+    },
+    "sixian/elementary/profile.json": {
+      "type": "dict",
+      "total_keys": 15,
+      "preview": [
+        {
+          "key": "schema_version",
+          "value": 1
+        },
+        {
+          "key": "dialect",
+          "value": "sixian"
+        },
+        {
+          "key": "dialect_name",
+          "value": "四縣腔"
+        },
+        {
+          "key": "level",
+          "value": "elementary"
+        },
+        {
+          "key": "level_name",
+          "value": "初級"
+        }
+      ]
+    },
+    "sixian/elementary/lesson_map.json": {
+      "type": "dict",
+      "total_keys": 18,
+      "preview": [
+        {
+          "key": "1人體與醫療",
+          "value": 19
+        },
+        {
+          "key": "2心理活動與感覺",
+          "value": 20
+        },
+        {
+          "key": "3外在活動與動作",
+          "value": 21
+        },
+        {
+          "key": "4事物狀態與變化",
+          "value": 22
+        },
+        {
+          "key": "5抽象概念與形容",
+          "value": 23
+        }
+      ]
+    }
+  }
+}

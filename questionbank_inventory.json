@@ -1,0 +1,869 @@
+{
+  "audio": {
+    "exists": true,
+    "path": "/Users/yuxuanwen/development/Taiwan_talk/taiwantalk_hakka_script/audio",
+    "total_audio_files": 12976,
+    "total_size_bytes": 620791630,
+    "extensions": {
+      ".mp3": 12976
+    },
+    "parsed_filename_count": 12976,
+    "unparsed_filename_count": 0,
+    "dialects": {
+      "海陸": 6476,
+      "四縣": 6500
+    },
+    "levels": {
+      "基礎級": 2074,
+      "中級": 7188,
+      "初級": 3714
+    },
+    "kinds": {
+      "詞彙": 6036,
+      "例句-12": 92,
+      "例句": 4929,
+      "例句-02": 134,
+      "例句-05": 178,
+      "例句-18": 178,
+      "例句-01": 54,
+      "例句-16": 42,
+      "例句-03": 284,
+      "例句-04": 265,
+      "例句-17": 114,
+      "例句-06": 76,
+      "例句-15": 28,
+      "例句-07": 128,
+      "例句-09": 178,
+      "例句-08": 58,
+      "例句-13": 66,
+      "例句-11": 82,
+      "例句-14": 46,
+      "例句-10": 8
+    },
+    "samples": [
+      {
+        "parsed": true,
+        "stem": "海陸-基礎級-詞彙-15-009",
+        "dialect": "海陸",
+        "level": "基礎級",
+        "kind": "詞彙",
+        "group_no": "15",
+        "item_no": "009",
+        "question_id": "海陸-基礎級-詞彙-15-009",
+        "relative_path": "hailu/Basic/words/海陸-基礎級-詞彙-15-009.mp3"
+      },
+      {
+        "parsed": true,
+        "stem": "海陸-基礎級-詞彙-05-009",
+        "dialect": "海陸",
+        "level": "基礎級",
+        "kind": "詞彙",
+        "group_no": "05",
+        "item_no": "009",
+        "question_id": "海陸-基礎級-詞彙-05-009",
+        "relative_path": "hailu/Basic/words/海陸-基礎級-詞彙-05-009.mp3"
+      },
+      {
+        "parsed": true,
+        "stem": "海陸-基礎級-詞彙-08-016",
+        "dialect": "海陸",
+        "level": "基礎級",
+        "kind": "詞彙",
+        "group_no": "08",
+        "item_no": "016",
+        "question_id": "海陸-基礎級-詞彙-08-016",
+        "relative_path": "hailu/Basic/words/海陸-基礎級-詞彙-08-016.mp3"
+      },
+      {
+        "parsed": true,
+        "stem": "海陸-基礎級-詞彙-18-002",
+        "dialect": "海陸",
+        "level": "基礎級",
+        "kind": "詞彙",
+        "group_no": "18",
+        "item_no": "002",
+        "question_id": "海陸-基礎級-詞彙-18-002",
+        "relative_path": "hailu/Basic/words/海陸-基礎級-詞彙-18-002.mp3"
+      },
+      {
+        "parsed": true,
+        "stem": "海陸-基礎級-詞彙-05-021",
+        "dialect": "海陸",
+        "level": "基礎級",
+        "kind": "詞彙",
+        "group_no": "05",
+        "item_no": "021",
+        "question_id": "海陸-基礎級-詞彙-05-021",
+        "relative_path": "hailu/Basic/words/海陸-基礎級-詞彙-05-021.mp3"
+      },
+      {
+        "parsed": true,
+        "stem": "海陸-基礎級-詞彙-05-035",
+        "dialect": "海陸",
+        "level": "基礎級",
+        "kind": "詞彙",
+        "group_no": "05",
+        "item_no": "035",
+        "question_id": "海陸-基礎級-詞彙-05-035",
+        "relative_path": "hailu/Basic/words/海陸-基礎級-詞彙-05-035.mp3"
+      },
+      {
+        "parsed": true,
+        "stem": "海陸-基礎級-詞彙-18-016",
+        "dialect": "海陸",
+        "level": "基礎級",
+        "kind": "詞彙",
+        "group_no": "18",
+        "item_no": "016",
+        "question_id": "海陸-基礎級-詞彙-18-016",
+        "relative_path": "hailu/Basic/words/海陸-基礎級-詞彙-18-016.mp3"
+      },
+      {
+        "parsed": true,
+        "stem": "海陸-基礎級-詞彙-08-002",
+        "dialect": "海陸",
+        "level": "基礎級",
+        "kind": "詞彙",
+        "group_no": "08",
+        "item_no": "002",
+        "question_id": "海陸-基礎級-詞彙-08-002",
+        "relative_path": "hailu/Basic/words/海陸-基礎級-詞彙-08-002.mp3"
+      },
+      {
+        "parsed": true,
+        "stem": "海陸-基礎級-詞彙-09-007",
+        "dialect": "海陸",
+        "level": "基礎級",
+        "kind": "詞彙",
+        "group_no": "09",
+        "item_no": "007",
+        "question_id": "海陸-基礎級-詞彙-09-007",
+        "relative_path": "hailu/Basic/words/海陸-基礎級-詞彙-09-007.mp3"
+      },
+      {
+        "parsed": true,
+        "stem": "海陸-基礎級-詞彙-09-013",
+        "dialect": "海陸",
+        "level": "基礎級",
+        "kind": "詞彙",
+        "group_no": "09",
+        "item_no": "013",
+        "question_id": "海陸-基礎級-詞彙-09-013",
+        "relative_path": "hailu/Basic/words/海陸-基礎級-詞彙-09-013.mp3"
+      },
+      {
+        "parsed": true,
+        "stem": "海陸-基礎級-詞彙-11-001",
+        "dialect": "海陸",
+        "level": "基礎級",
+        "kind": "詞彙",
+        "group_no": "11",
+        "item_no": "001",
+        "question_id": "海陸-基礎級-詞彙-11-001",
+        "relative_path": "hailu/Basic/words/海陸-基礎級-詞彙-11-001.mp3"
+      },
+      {
+        "parsed": true,
+        "stem": "海陸-基礎級-詞彙-01-015",
+        "dialect": "海陸",
+        "level": "基礎級",
+        "kind": "詞彙",
+        "group_no": "01",
+        "item_no": "015",
+        "question_id": "海陸-基礎級-詞彙-01-015",
+        "relative_path": "hailu/Basic/words/海陸-基礎級-詞彙-01-015.mp3"
+      },
+      {
+        "parsed": true,
+        "stem": "海陸-基礎級-詞彙-01-001",
+        "dialect": "海陸",
+        "level": "基礎級",
+        "kind": "詞彙",
+        "group_no": "01",
+        "item_no": "001",
+        "question_id": "海陸-基礎級-詞彙-01-001",
+        "relative_path": "hailu/Basic/words/海陸-基礎級-詞彙-01-001.mp3"
+      },
+      {
+        "parsed": true,
+        "stem": "海陸-基礎級-詞彙-07-044",
+        "dialect": "海陸",
+        "level": "基礎級",
+        "kind": "詞彙",
+        "group_no": "07",
+        "item_no": "044",
+        "question_id": "海陸-基礎級-詞彙-07-044",
+        "relative_path": "hailu/Basic/words/海陸-基礎級-詞彙-07-044.mp3"
+      },
+      {
+        "parsed": true,
+        "stem": "海陸-基礎級-詞彙-07-050",
+        "dialect": "海陸",
+        "level": "基礎級",
+        "kind": "詞彙",
+        "group_no": "07",
+        "item_no": "050",
+        "question_id": "海陸-基礎級-詞彙-07-050",
+        "relative_path": "hailu/Basic/words/海陸-基礎級-詞彙-07-050.mp3"
+      },
+      {
+        "parsed": true,
+        "stem": "海陸-基礎級-詞彙-16-041",
+        "dialect": "海陸",
+        "level": "基礎級",
+        "kind": "詞彙",
+        "group_no": "16",
+        "item_no": "041",
+        "question_id": "海陸-基礎級-詞彙-16-041",
+        "relative_path": "hailu/Basic/words/海陸-基礎級-詞彙-16-041.mp3"
+      },
+      {
+        "parsed": true,
+        "stem": "海陸-基礎級-詞彙-16-040",
+        "dialect": "海陸",
+        "level": "基礎級",
+        "kind": "詞彙",
+        "group_no": "16",
+        "item_no": "040",
+        "question_id": "海陸-基礎級-詞彙-16-040",
+        "relative_path": "hailu/Basic/words/海陸-基礎級-詞彙-16-040.mp3"
+      },
+      {
+        "parsed": true,
+        "stem": "海陸-基礎級-詞彙-07-051",
+        "dialect": "海陸",
+        "level": "基礎級",
+        "kind": "詞彙",
+        "group_no": "07",
+        "item_no": "051",
+        "question_id": "海陸-基礎級-詞彙-07-051",
+        "relative_path": "hailu/Basic/words/海陸-基礎級-詞彙-07-051.mp3"
+      },
+      {
+        "parsed": true,
+        "stem": "海陸-基礎級-詞彙-07-045",
+        "dialect": "海陸",
+        "level": "基礎級",
+        "kind": "詞彙",
+        "group_no": "07",
+        "item_no": "045",
+        "question_id": "海陸-基礎級-詞彙-07-045",
+        "relative_path": "hailu/Basic/words/海陸-基礎級-詞彙-07-045.mp3"
+      },
+      {
+        "parsed": true,
+        "stem": "海陸-基礎級-詞彙-01-014",
+        "dialect": "海陸",
+        "level": "基礎級",
+        "kind": "詞彙",
+        "group_no": "01",
+        "item_no": "014",
+        "question_id": "海陸-基礎級-詞彙-01-014",
+        "relative_path": "hailu/Basic/words/海陸-基礎級-詞彙-01-014.mp3"
+      },
+      {
+        "parsed": true,
+        "stem": "海陸-基礎級-詞彙-01-028",
+        "dialect": "海陸",
+        "level": "基礎級",
+        "kind": "詞彙",
+        "group_no": "01",
+        "item_no": "028",
+        "question_id": "海陸-基礎級-詞彙-01-028",
+        "relative_path": "hailu/Basic/words/海陸-基礎級-詞彙-01-028.mp3"
+      },
+      {
+        "parsed": true,
+        "stem": "海陸-基礎級-詞彙-09-012",
+        "dialect": "海陸",
+        "level": "基礎級",
+        "kind": "詞彙",
+        "group_no": "09",
+        "item_no": "012",
+        "question_id": "海陸-基礎級-詞彙-09-012",
+        "relative_path": "hailu/Basic/words/海陸-基礎級-詞彙-09-012.mp3"
+      },
+      {
+        "parsed": true,
+        "stem": "海陸-基礎級-詞彙-09-006",
+        "dialect": "海陸",
+        "level": "基礎級",
+        "kind": "詞彙",
+        "group_no": "09",
+        "item_no": "006",
+        "question_id": "海陸-基礎級-詞彙-09-006",
+        "relative_path": "hailu/Basic/words/海陸-基礎級-詞彙-09-006.mp3"
+      },
+      {
+        "parsed": true,
+        "stem": "海陸-基礎級-詞彙-05-034",
+        "dialect": "海陸",
+        "level": "基礎級",
+        "kind": "詞彙",
+        "group_no": "05",
+        "item_no": "034",
+        "question_id": "海陸-基礎級-詞彙-05-034",
+        "relative_path": "hailu/Basic/words/海陸-基礎級-詞彙-05-034.mp3"
+      },
+      {
+        "parsed": true,
+        "stem": "海陸-基礎級-詞彙-18-017",
+        "dialect": "海陸",
+        "level": "基礎級",
+        "kind": "詞彙",
+        "group_no": "18",
+        "item_no": "017",
+        "question_id": "海陸-基礎級-詞彙-18-017",
+        "relative_path": "hailu/Basic/words/海陸-基礎級-詞彙-18-017.mp3"
+      },
+      {
+        "parsed": true,
+        "stem": "海陸-基礎級-詞彙-08-003",
+        "dialect": "海陸",
+        "level": "基礎級",
+        "kind": "詞彙",
+        "group_no": "08",
+        "item_no": "003",
+        "question_id": "海陸-基礎級-詞彙-08-003",
+        "relative_path": "hailu/Basic/words/海陸-基礎級-詞彙-08-003.mp3"
+      },
+      {
+        "parsed": true,
+        "stem": "海陸-基礎級-詞彙-08-017",
+        "dialect": "海陸",
+        "level": "基礎級",
+        "kind": "詞彙",
+        "group_no": "08",
+        "item_no": "017",
+        "question_id": "海陸-基礎級-詞彙-08-017",
+        "relative_path": "hailu/Basic/words/海陸-基礎級-詞彙-08-017.mp3"
+      },
+      {
+        "parsed": true,
+        "stem": "海陸-基礎級-詞彙-18-003",
+        "dialect": "海陸",
+        "level": "基礎級",
+        "kind": "詞彙",
+        "group_no": "18",
+        "item_no": "003",
+        "question_id": "海陸-基礎級-詞彙-18-003",
+        "relative_path": "hailu/Basic/words/海陸-基礎級-詞彙-18-003.mp3"
+      },
+      {
+        "parsed": true,
+        "stem": "海陸-基礎級-詞彙-05-020",
+        "dialect": "海陸",
+        "level": "基礎級",
+        "kind": "詞彙",
+        "group_no": "05",
+        "item_no": "020",
+        "question_id": "海陸-基礎級-詞彙-05-020",
+        "relative_path": "hailu/Basic/words/海陸-基礎級-詞彙-05-020.mp3"
+      },
+      {
+        "parsed": true,
+        "stem": "海陸-基礎級-詞彙-05-008",
+        "dialect": "海陸",
+        "level": "基礎級",
+        "kind": "詞彙",
+        "group_no": "05",
+        "item_no": "008",
+        "question_id": "海陸-基礎級-詞彙-05-008",
+        "relative_path": "hailu/Basic/words/海陸-基礎級-詞彙-05-008.mp3"
+      }
+    ],
+    "unparsed_samples": []
+  },
+  "generated": {
+    "exists": true,
+    "path": "/Users/yuxuanwen/development/Taiwan_talk/taiwantalk_hakka_script/generated",
+    "total_files": 938,
+    "extensions": {
+      ".ods": 6,
+      ".json": 36,
+      ".csv": 896
+    },
+    "json_files": 36,
+    "invalid_json": 0,
+    "json_top_level_types": {
+      "dict": 36
+    },
+    "most_common_json_keys": [
+      {
+        "key": "dialect",
+        "count": 12
+      },
+      {
+        "key": "level",
+        "count": 12
+      },
+      {
+        "key": "expected_words",
+        "count": 6
+      },
+      {
+        "key": "actual_words",
+        "count": 6
+      },
+      {
+        "key": "missing_words",
+        "count": 6
+      },
+      {
+        "key": "extra_words",
+        "count": 6
+      },
+      {
+        "key": "expected_sentences",
+        "count": 6
+      },
+      {
+        "key": "actual_sentences",
+        "count": 6
+      },
+      {
+        "key": "missing_sentences",
+        "count": 6
+      },
+      {
+        "key": "extra_sentences",
+        "count": 6
+      },
+      {
+        "key": "schema_version",
+        "count": 6
+      },
+      {
+        "key": "dialect_name",
+        "count": 6
+      },
+      {
+        "key": "level_name",
+        "count": 6
+      },
+      {
+        "key": "example_romanization_column",
+        "count": 6
+      },
+      {
+        "key": "source_rows",
+        "count": 6
+      },
+      {
+        "key": "eligible_source_rows",
+        "count": 6
+      },
+      {
+        "key": "complete_rows",
+        "count": 6
+      },
+      {
+        "key": "lex_count",
+        "count": 6
+      },
+      {
+        "key": "sense_count",
+        "count": 6
+      },
+      {
+        "key": "example_count",
+        "count": 6
+      },
+      {
+        "key": "categories",
+        "count": 6
+      },
+      {
+        "key": "category_map",
+        "count": 6
+      },
+      {
+        "key": "lesson_map",
+        "count": 6
+      },
+      {
+        "key": "1人體與醫療",
+        "count": 6
+      },
+      {
+        "key": "2心理活動與感覺",
+        "count": 6
+      },
+      {
+        "key": "16數詞量詞",
+        "count": 6
+      },
+      {
+        "key": "rules",
+        "count": 6
+      },
+      {
+        "key": "totals",
+        "count": 6
+      },
+      {
+        "key": "status_counts",
+        "count": 6
+      },
+      {
+        "key": "3外在活動與動作",
+        "count": 4
+      },
+      {
+        "key": "4事物狀態與變化",
+        "count": 4
+      },
+      {
+        "key": "5抽象概念與形容",
+        "count": 4
+      },
+      {
+        "key": "6社會關係與行為",
+        "count": 4
+      },
+      {
+        "key": "7居家生活",
+        "count": 4
+      },
+      {
+        "key": "8生物",
+        "count": 4
+      },
+      {
+        "key": "9自然與景觀",
+        "count": 4
+      },
+      {
+        "key": "11通訊、建設與交通",
+        "count": 4
+      },
+      {
+        "key": "12職業與經濟",
+        "count": 4
+      },
+      {
+        "key": "13藝文與教育",
+        "count": 4
+      },
+      {
+        "key": "14歲時祭儀、習俗與宗教",
+        "count": 4
+      },
+      {
+        "key": "15代詞",
+        "count": 4
+      },
+      {
+        "key": "17特殊詞類",
+        "count": 4
+      },
+      {
+        "key": "18時空與情狀副詞",
+        "count": 4
+      },
+      {
+        "key": "10法律、政治與軍事",
+        "count": 4
+      },
+      {
+        "key": "3代詞",
+        "count": 2
+      },
+      {
+        "key": "4外在活動與動作",
+        "count": 2
+      },
+      {
+        "key": "5生物",
+        "count": 2
+      },
+      {
+        "key": "6自然與景觀",
+        "count": 2
+      },
+      {
+        "key": "7事物狀態與變化",
+        "count": 2
+      },
+      {
+        "key": "8居家生活",
+        "count": 2
+      },
+      {
+        "key": "9抽象概念與形容",
+        "count": 2
+      },
+      {
+        "key": "11社會關係與行為",
+        "count": 2
+      },
+      {
+        "key": "12時空與情狀副詞",
+        "count": 2
+      },
+      {
+        "key": "13特殊詞類",
+        "count": 2
+      },
+      {
+        "key": "14通訊、建設與交通",
+        "count": 2
+      },
+      {
+        "key": "15歲時祭儀、習俗與宗教",
+        "count": 2
+      },
+      {
+        "key": "17職業與經濟",
+        "count": 2
+      },
+      {
+        "key": "18藝文與教育",
+        "count": 2
+      },
+      {
+        "key": "海陸-基礎級-例句-01-001",
+        "count": 1
+      },
+      {
+        "key": "海陸-基礎級-例句-01-002",
+        "count": 1
+      },
+      {
+        "key": "海陸-基礎級-例句-01-003",
+        "count": 1
+      },
+      {
+        "key": "海陸-基礎級-例句-01-004-01",
+        "count": 1
+      },
+      {
+        "key": "海陸-基礎級-例句-01-004-02",
+        "count": 1
+      },
+      {
+        "key": "海陸-基礎級-例句-01-005",
+        "count": 1
+      },
+      {
+        "key": "海陸-基礎級-例句-01-006-01",
+        "count": 1
+      },
+      {
+        "key": "海陸-基礎級-例句-01-006-02",
+        "count": 1
+      },
+      {
+        "key": "海陸-基礎級-例句-01-007",
+        "count": 1
+      },
+      {
+        "key": "海陸-基礎級-例句-01-008",
+        "count": 1
+      },
+      {
+        "key": "海陸-基礎級-例句-01-009",
+        "count": 1
+      },
+      {
+        "key": "海陸-基礎級-例句-01-010",
+        "count": 1
+      },
+      {
+        "key": "海陸-基礎級-例句-01-011-01",
+        "count": 1
+      },
+      {
+        "key": "海陸-基礎級-例句-01-011-02",
+        "count": 1
+      },
+      {
+        "key": "海陸-基礎級-例句-01-013",
+        "count": 1
+      },
+      {
+        "key": "海陸-基礎級-例句-01-014",
+        "count": 1
+      },
+      {
+        "key": "海陸-基礎級-例句-01-015",
+        "count": 1
+      },
+      {
+        "key": "海陸-基礎級-例句-01-016",
+        "count": 1
+      },
+      {
+        "key": "海陸-基礎級-例句-01-017-01",
+        "count": 1
+      },
+      {
+        "key": "海陸-基礎級-例句-01-017-02",
+        "count": 1
+      },
+      {
+        "key": "海陸-基礎級-例句-01-018-01",
+        "count": 1
+      },
+      {
+        "key": "海陸-基礎級-例句-01-018-02",
+        "count": 1
+      },
+      {
+        "key": "海陸-基礎級-例句-01-019",
+        "count": 1
+      },
+      {
+        "key": "海陸-基礎級-例句-01-020",
+        "count": 1
+      },
+      {
+        "key": "海陸-基礎級-例句-01-021",
+        "count": 1
+      },
+      {
+        "key": "海陸-基礎級-例句-01-022",
+        "count": 1
+      },
+      {
+        "key": "海陸-基礎級-例句-01-023",
+        "count": 1
+      },
+      {
+        "key": "海陸-基礎級-例句-01-024",
+        "count": 1
+      },
+      {
+        "key": "海陸-基礎級-例句-01-025",
+        "count": 1
+      },
+      {
+        "key": "海陸-基礎級-例句-01-026",
+        "count": 1
+      },
+      {
+        "key": "海陸-基礎級-例句-01-027",
+        "count": 1
+      },
+      {
+        "key": "海陸-基礎級-例句-01-028",
+        "count": 1
+      },
+      {
+        "key": "海陸-基礎級-例句-02-001",
+        "count": 1
+      },
+      {
+        "key": "海陸-基礎級-例句-02-002",
+        "count": 1
+      },
+      {
+        "key": "海陸-基礎級-例句-02-003-01",
+        "count": 1
+      },
+      {
+        "key": "海陸-基礎級-例句-02-003-02",
+        "count": 1
+      },
+      {
+        "key": "海陸-基礎級-例句-02-004",
+        "count": 1
+      },
+      {
+        "key": "海陸-基礎級-例句-02-005-01",
+        "count": 1
+      },
+      {
+        "key": "海陸-基礎級-例句-02-005-02",
+        "count": 1
+      },
+      {
+        "key": "海陸-基礎級-例句-02-006",
+        "count": 1
+      },
+      {
+        "key": "海陸-基礎級-例句-02-007",
+        "count": 1
+      },
+      {
+        "key": "海陸-基礎級-例句-02-008-01",
+        "count": 1
+      }
+    ],
+    "audio_reference_count": 25989,
+    "unique_audio_reference_count": 13010,
+    "matched_audio_by_stem": 12976,
+    "missing_audio_by_stem": 34,
+    "unused_audio_by_stem": 0,
+    "missing_audio_examples": [
+      "四縣-中級-例句-04-104",
+      "四縣-中級-例句-07-014-01",
+      "四縣-中級-例句-07-014-02",
+      "四縣-中級-例句-08-008",
+      "四縣-中級-例句-09-170",
+      "四縣-中級-例句-11-013-01",
+      "四縣-中級-例句-11-013-02",
+      "四縣-中級-例句-12-116-01",
+      "四縣-中級-例句-12-116-02",
+      "四縣-中級-詞彙-09-170",
+      "海陸-中級-例句-01-054-01",
+      "海陸-中級-例句-01-054-02",
+      "海陸-中級-例句-02-024",
+      "海陸-中級-例句-04-065",
+      "海陸-中級-例句-04-066",
+      "海陸-中級-例句-04-067-01",
+      "海陸-中級-例句-04-067-02",
+      "海陸-中級-例句-04-118-02",
+      "海陸-中級-例句-04-134",
+      "海陸-中級-例句-04-135",
+      "海陸-中級-例句-08-009-01",
+      "海陸-中級-例句-08-009-02",
+      "海陸-中級-例句-11-088",
+      "海陸-中級-例句-11-164",
+      "海陸-中級-例句-17-018",
+      "海陸-中級-詞彙-04-065",
+      "海陸-中級-詞彙-04-066",
+      "海陸-中級-詞彙-04-067",
+      "海陸-中級-詞彙-04-134",
+      "海陸-中級-詞彙-04-135",
+      "海陸-中級-詞彙-06-018",
+      "海陸-中級-詞彙-08-009",
+      "海陸-中級-詞彙-09-217",
+      "海陸-中級-詞彙-11-164"
+    ],
+    "unused_audio_examples": [],
+    "samples": [
+      "hailu/basic/hakka_normalized.ods",
+      "hailu/basic/sentence_audio_manifest.json",
+      "hailu/basic/audio_validation.json",
+      "hailu/basic/words_audio_manifest.json",
+      "hailu/basic/profile.json",
+      "hailu/basic/lesson_map.json",
+      "hailu/basic/csv/quads/基礎級/15代詞.csv",
+      "hailu/basic/csv/quads/基礎級/8生物.csv",
+      "hailu/basic/csv/quads/基礎級/6社會關係與行為.csv",
+      "hailu/basic/csv/quads/基礎級/11通訊、建設與交通.csv",
+      "hailu/basic/csv/quads/基礎級/9自然與景觀.csv",
+      "hailu/basic/csv/quads/基礎級/18時空與情狀副詞.csv",
+      "hailu/basic/csv/quads/基礎級/13藝文與教育.csv",
+      "hailu/basic/csv/quads/基礎級/17特殊詞類.csv",
+      "hailu/basic/csv/quads/基礎級/1人體與醫療.csv",
+      "hailu/basic/csv/quads/基礎級/7居家生活.csv",
+      "hailu/basic/csv/quads/基礎級/5抽象概念與形容.csv",
+      "hailu/basic/csv/quads/基礎級/3外在活動與動作.csv",
+      "hailu/basic/csv/quads/基礎級/2心理活動與感覺.csv",
+      "hailu/basic/csv/speak/基礎級/4事物狀態與變化.csv",
+      "hailu/basic/csv/speak/基礎級/16數詞量詞.csv",
+      "hailu/basic/csv/speak/基礎級/15代詞.csv",
+      "hailu/basic/csv/speak/基礎級/8生物.csv",
+      "hailu/basic/csv/speak/基礎級/6社會關係與行為.csv",
+      "hailu/basic/csv/speak/基礎級/11通訊、建設與交通.csv",
+      "hailu/basic/csv/speak/基礎級/9自然與景觀.csv",
+      "hailu/basic/csv/speak/基礎級/18時空與情狀副詞.csv",
+      "hailu/basic/csv/speak/基礎級/13藝文與教育.csv",
+      "hailu/basic/csv/speak/基礎級/17特殊詞類.csv",
+      "hailu/basic/csv/speak/基礎級/1人體與醫療.csv"
+    ],
+    "invalid_json_samples": []
+  }
+}

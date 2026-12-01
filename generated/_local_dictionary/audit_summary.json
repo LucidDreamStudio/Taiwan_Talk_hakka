@@ -1,0 +1,57 @@
+{
+  "key_rule": "dialect + lesson_id + lex_id + sense_id",
+  "dictionary_lookup": "fully_local",
+  "quad_pack": "not_applicable",
+  "theme_bank": "not_applicable",
+  "dialects": {
+    "sixian": {
+      "entries": 3024,
+      "duplicate_composite_keys": 0,
+      "unresolved_question_refs": 0,
+      "per_level": {
+        "basic": {
+          "dictionary_entries": 483,
+          "unique_composite_keys": 483,
+          "unresolved_question_refs": 0
+        },
+        "elementary": {
+          "dictionary_entries": 840,
+          "unique_composite_keys": 840,
+          "unresolved_question_refs": 0
+        },
+        "intermediate": {
+          "dictionary_entries": 1701,
+          "unique_composite_keys": 1701,
+          "unresolved_question_refs": 0
+        }
+      }
+    },
+    "hailu": {
+      "entries": 3022,
+      "duplicate_composite_keys": 0,
+      "unresolved_question_refs": 0,
+      "per_level": {
+        "basic": {
+          "dictionary_entries": 483,
+          "unique_composite_keys": 483,
+          "unresolved_question_refs": 0
+        },
+        "elementary": {
+          "dictionary_entries": 840,
+          "unique_composite_keys": 840,
+          "unresolved_question_refs": 0
+        },
+        "intermediate": {
+          "dictionary_entries": 1699,
+          "unique_composite_keys": 1699,
+          "unresolved_question_refs": 0
+        }
+      }
+    }
+  },
+  "overall": {
+    "duplicate_composite_keys": 0,
+    "unresolved_question_refs": 0,
+    "json_ready": true
+  }
+}

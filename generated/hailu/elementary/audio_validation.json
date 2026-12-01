@@ -1,0 +1,14 @@
+{
+  "dialect": "hailu",
+  "level": "elementary",
+  "expected_words": 840,
+  "actual_words": 840,
+  "missing_words": [],
+  "extra_words": [],
+  "expected_sentences": 1017,
+  "actual_sentences": 1018,
+  "missing_sentences": [],
+  "extra_sentences": [
+    "海陸-初級-例句-08-016(1).mp3"
+  ]
+}

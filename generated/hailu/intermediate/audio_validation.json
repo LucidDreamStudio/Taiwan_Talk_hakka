@@ -1,0 +1,14 @@
+{
+  "dialect": "hailu",
+  "level": "intermediate",
+  "expected_words": 1699,
+  "actual_words": 1699,
+  "missing_words": [],
+  "extra_words": [],
+  "expected_sentences": 1905,
+  "actual_sentences": 1906,
+  "missing_sentences": [],
+  "extra_sentences": [
+    "海陸-中級-例句-08-009.mp3"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "dialect": "hailu",
+  "level": "basic",
+  "expected_words": 483,
+  "actual_words": 483,
+  "missing_words": [],
+  "extra_words": [],
+  "expected_sentences": 554,
+  "actual_sentences": 554,
+  "missing_sentences": [],
+  "extra_sentences": []
+}
