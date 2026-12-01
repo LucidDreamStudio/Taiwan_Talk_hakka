@@ -209,6 +209,12 @@ def build_indices() -> Tuple[Dict[str, int], Dict[str, int]]:
         g += 1
     return big2g, small2s
 
+def collection_path(collection_ref):
+    """Use the public SDK API; CollectionReference has no .path property."""
+    parent = collection_ref.parent
+    return f"{parent.path}/{collection_ref.id}" if parent is not None else collection_ref.id
+
+
 def ensure_clients(sa_path: str):
     import firebase_admin
     from firebase_admin import credentials, firestore
@@ -826,8 +832,9 @@ def main():
             lesson_id = f"lesson{order}"
             col = db.collection(ROOT_COLLECTION).document(dialect).collection("lessons").document(lesson_id).collection(target_collection)
             expected_path = f"{ROOT_COLLECTION}/{dialect}/lessons/{lesson_id}/{target_collection}"
-            if col.path != expected_path:
-                raise RuntimeError(f"目的路徑不符，停止補傳：{col.path} != {expected_path}")
+            actual_path = collection_path(col)
+            if actual_path != expected_path:
+                raise RuntimeError(f"目的路徑不符，停止補傳：{actual_path} != {expected_path}")
             existing = stream_collection_with_retry(col, label=lesson_id)
             known = set()
             max_seq = args.start_seq - 1
@@ -893,7 +900,7 @@ def main():
                 entry["doc_id"] = doc_id
                 if args.dry_run:
                     entry["result"] = "would_upload"
-                    print(f"  [DRY] {col.path}/{doc_id} <- {rec['file']}:{rec['line']}")
+                    print(f"  [DRY] {actual_path}/{doc_id} <- {rec['file']}:{rec['line']}")
                     added += 1
                 else:
                     pending.append(("create", col.document(doc_id), doc))
